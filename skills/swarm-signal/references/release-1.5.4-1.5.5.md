@@ -1,0 +1,4 @@
+# Focus and transport 1.5.4–1.5.5
+1.5.4 adds evidence-based focus ranking. Independent 12 scenarios; selected B exact integer ratios/cross-products. 10k fixture same process alternating CPU medians A55.92/B42.48ms; peak allocations A6.35MB/B1.51MB. No float rounding error, unmeasured distinguished from zero, rejected effort included. Advisory only; not proof of actual causal ROI.
+  
+1.5.5 replaces quadratic per-prefix HMAC/re-encoding with full-page fast path + binary search for largest exact authenticated prefix. Independent 175 frame/HMAC/cursor cases and 11 prior real process tests. 100 event authenticated loopback wall median155.58→22.22ms (~7x), single event10.76→10.13ms near equal (same test fixture). Internal page selection CPU205.77→3.85ms in separate benchmark. No skipped cursor, frame bound or signature weakening. Not a claim about network-wide or model response speed.

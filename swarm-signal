@@ -1,0 +1,76 @@
+#!/bin/sh
+# Swarm Signal Rust-first launcher. Never silently falls back.
+set -eu
+ROOT=$(CDPATH= cd "$(dirname "$0")" && pwd)
+CRATE="$ROOT/tools/native-ledger-rust"
+BASE="$ROOT/bin/swarm-signal-linux-x86_64"
+BASE_SHA=3f1a829899dd2b78b08d4a23fa0246aeaedc5a15974787dacaa53a4dd7a57498
+local_build="$CRATE/target/release/swarm-native-ledger-research"
+usage() {
+  cat <<'EOF'
+Swarm Signal — Rust-first v1.1.0
+  ./swarm-signal doctor
+  ./swarm-signal demo --lanes N
+  ./swarm-signal ledger DB_PATH                # JSON-lines stdin/stdout
+  ./swarm-signal serve DB MANIFEST_JSON BASE64_KEYS_JSON
+  ./swarm-signal client MANIFEST_JSON ACTOR_KEY_JSON ACTOR PORT
+  ./swarm-signal issue --journal DB --manifest JSON --keys JSON --verifier-key FILE --artifact FILE --evidence-dir DIR --certificate FILE
+  ./swarm-signal verify [same arguments] --expected-run ID
+  ./swarm-signal build                         # existing Rust + system libraries; explicit build
+  ./swarm-signal legacy demo --lanes N          # explicit Python compatibility model
+  ./swarm-signal --version
+
+Linux x86_64 bundled native binary, if present, is checksum-verified before use.
+Source-only checkout requires explicit build. No automatic Python fallback.
+macOS arm64 source support; run doctor/build and local checks before use.
+This tool does not launch AI agents, connect remotely or grant permissions.
+EOF
+}
+resolve_native() {
+  system=$(uname -s)
+  arch=$(uname -m)
+  if [ "${SWARM_SIGNAL_LOCAL_BUILD:-0}" = 1 ] || [ ! -f "$BASE" ] || [ "$system/$arch" != Linux/x86_64 ]; then
+    if [ ! -x "$local_build" ]; then
+      printf '%s\n' 'Rust executable is unavailable for this platform. Run ./swarm-signal build with the required compiler/system libraries, or use explicit legacy demo. No fallback ran.' >&2
+      exit 2
+    fi
+    NATIVE="$local_build"
+    NATIVE_ORIGIN='locally built source'
+  else
+    if [ ! -x "$BASE" ]; then printf '%s\n' 'Bundled native executable is not executable.' >&2; exit 2; fi
+    actual=$(sha256sum "$BASE" | awk '{print $1}')
+    if [ "$actual" != "$BASE_SHA" ]; then printf '%s\n' 'Native executable integrity mismatch. Refusing execution.' >&2; exit 3; fi
+    NATIVE="$BASE"
+    NATIVE_ORIGIN='verified bundled Linux x86_64'
+  fi
+}
+cmd=${1:---help}
+case "$cmd" in
+  --help|-h|help) usage; exit 0 ;;
+  build)
+    shift; [ "$#" -eq 0 ] || { usage >&2; exit 2; }
+    command -v cargo >/dev/null 2>&1 || { printf '%s\n' 'Cargo/Rust not available. Install an authorized compiler and required system development libraries first.' >&2; exit 2; }
+    cargo build --release --locked --manifest-path "$CRATE/Cargo.toml"
+    engine=$("$local_build" --version)
+    case "$engine" in "swarm-native-ledger-research 0.1.0"*) printf '%s\n' 'Swarm Signal Rust-first 1.1.0' 'engine=0.1.0 backend=rust origin=locally-built-source' ;; *) printf '%s\n' 'Unexpected native engine identity' >&2; exit 3 ;; esac
+    exit 0 ;;
+  legacy)
+    shift
+    if [ "${1:-}" = demo ]; then shift; exec python3 -B "$ROOT/skills/swarm-signal/scripts/signal_demo.py" "$@"; fi
+    printf '%s\n' 'The legacy command supports only demo; other Python compatibility tools are documented separately.' >&2; exit 2 ;;
+  doctor)
+    shift; [ "$#" -eq 0 ] || { usage >&2; exit 2; }
+    resolve_native
+    printf '%s\n' "backend=rust" "origin=$NATIVE_ORIGIN" "platform=$(uname -s)/$(uname -m)" "dispatch=${SWARM_RESEARCH_IDLE:-fifo}" 
+    engine=$("$NATIVE" --version)
+    case "$engine" in "swarm-native-ledger-research 0.1.0"*) printf "%s\n" "engine=swarm-native-ledger-research/0.1.0" ;; *) printf "%s\n" "Unexpected native engine identity" >&2; exit 3 ;; esac
+    exit 0 ;;
+  --version)
+    resolve_native; engine=$("$NATIVE" --version)
+    case "$engine" in "swarm-native-ledger-research 0.1.0"*) printf '%s\n' 'Swarm Signal Rust-first 1.1.0' 'engine=0.1.0 backend=rust' ;; *) printf '%s\n' 'Unexpected native engine identity' >&2; exit 3 ;; esac; exit 0 ;;
+  ledger)
+    shift; [ "$#" -eq 1 ] || { usage >&2; exit 2; }; resolve_native; exec "$NATIVE" "$1" ;;
+  demo|serve|client|issue|verify)
+    resolve_native; exec "$NATIVE" "$@" ;;
+  *) usage >&2; exit 2 ;;
+esac

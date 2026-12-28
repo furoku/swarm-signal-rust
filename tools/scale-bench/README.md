@@ -1,0 +1,9 @@
+# Reproduce the v18 synthetic local scale baseline
+
+From the repository root, with POSIX Python 3.12 and existing stdlib modules, run one workload at a time:
+```sh
+python3 -B tools/scale-bench/transport/bench_transport.py --source-dir skills/swarm-signal/scripts --repeats 3 > transport.json
+python3 -B tools/scale-bench/supervisor/bench_supervisor.py --source-dir skills/swarm-signal/scripts --repeats 3 > supervisor.json
+python3 -B tools/scale-bench/evidence/benchmark.py --base skills/swarm-signal/scripts > evidence.json
+```
+These are the exact independently locked benchmark scripts. Explicit source directory arguments are required when using the repository layout (default paths refer to the isolated development layout). No new dependencies, API credentials or real model calls. Each uses fresh temporary local state and synthetic content, counts 4/20/50/100 logical actors with at least three repeats, concurrency at most four local operations/workers per benchmark. Do not execute the benchmarks concurrently when comparing performance. Exact source and fixture hashes and machine/interpreter context are emitted. Inspect all per-case statuses; missing/failed observations are not zero. Different workloads, percentile conventions and measurement scopes cannot be added or interpreted as equivalent. Transport counts actual client framing bytes at application socket boundary, not IP packets. EvidenceBus direct API wrapper serialization is not transport bytes or disk writes. Supervisor child CPU is cumulative waited-child CPU; RSS is process peak or largest waited child, not aggregate concurrent memory. Stop-to-reap observation is a local owned process upper bound, not LLM cancellation or kernel signal delivery. Scoped feed is selective delivery under the existing same-run observer trust boundary, not confidentiality against another authorized full-history reader. No formal v17 20-real-LLM or v20 same-model/token comparison is certified.

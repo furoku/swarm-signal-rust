@@ -1,0 +1,3 @@
+# 1.5.6 exact canonical frame reuse
+Authenticate and digest one validated event serialization with both domain-separated message and envelope wrappers. Internal structural depth/node/string budgets include the larger wrapper overhead and actual encoded limits are checked independently; public signing/digests unchanged, detached verified event fed to completion. 
+Independent new 35, prior 181 auth and 19 journal, additional 4 alias/corrupt predecessor cases passed. 10,000 valid complete events same CPU median 431.60→347.83ms (-19.4%); 1,000 journal snapshot 74.30→57.11ms (-23%). Candidate A reduced a helper but not full validation and was not adopted. 

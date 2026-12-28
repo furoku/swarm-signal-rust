@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1050" role="img" data-version="1.1.0" aria-labelledby="title desc" xml:lang="en"><title id="title">How Swarm Signal works</title><desc id="desc">Independent exploration → useful evidence → verified result</desc><rect width="1200" height="1050" rx="30" fill="#fffdf4"/><g font-family="system-ui,-apple-system,BlinkMacSystemFont,Noto Sans CJK JP,Noto Sans,Arial,sans-serif">
+<text x="58" y="72" fill="#1d2738" font-size="42" font-weight="800">How Swarm Signal works</text>
+<text x="60" y="116" fill="#1d2738" font-size="27" font-weight="500">Independent exploration → useful evidence → verified result</text>
+<rect x="60" y="151" width="1080" height="142" rx="24" fill="#f8d77e" stroke="#263148" stroke-width="3"/>
+<circle cx="108" cy="196" r="20" fill="#263148"/>
+<text x="108" y="204" text-anchor="middle" fill="#fff" font-size="22" font-weight="800">1</text>
+<text x="150" y="201" fill="#1d2738" font-size="31" font-weight="800">01 · Explore independently</text>
+<text x="150" y="239" fill="#1d2738" font-size="26" font-weight="650">A: rendering | B: memory | C: data | D: alternate</text>
+<text x="150" y="274" fill="#1d2738" font-size="24" font-weight="500">Record hypotheses before sharing.</text>
+<path d="M600 293 v17 m-10 -7 l10 10 10 -10" stroke="#263148" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60" y="318" width="1080" height="142" rx="24" fill="#b2d9eb" stroke="#263148" stroke-width="3"/>
+<circle cx="108" cy="363" r="20" fill="#263148"/>
+<text x="108" y="371" text-anchor="middle" fill="#fff" font-size="22" font-weight="800">2</text>
+<text x="150" y="368" fill="#1d2738" font-size="31" font-weight="800">02 · Share a useful failure</text>
+<text x="150" y="406" fill="#1d2738" font-size="26" font-weight="650">Observed memory spike + reproducible test</text>
+<text x="150" y="441" fill="#1d2738" font-size="24" font-weight="500">Send only to affected lanes; record receipt.</text>
+<path d="M600 460 v17 m-10 -7 l10 10 10 -10" stroke="#263148" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60" y="485" width="1080" height="142" rx="24" fill="#d2c5f2" stroke="#263148" stroke-width="3"/>
+<circle cx="108" cy="530" r="20" fill="#263148"/>
+<text x="108" y="538" text-anchor="middle" fill="#fff" font-size="22" font-weight="800">3</text>
+<text x="150" y="535" fill="#1d2738" font-size="31" font-weight="800">03 · Rust authenticated journal</text>
+<text x="150" y="573" fill="#1d2738" font-size="26" font-weight="650">HMAC + actor chain + SQLite WAL</text>
+<text x="150" y="608" fill="#1d2738" font-size="24" font-weight="500">Scoped feed, actual receipt, adoption or rejection.</text>
+<path d="M600 627 v17 m-10 -7 l10 10 10 -10" stroke="#263148" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60" y="652" width="1080" height="142" rx="24" fill="#a5dfc3" stroke="#263148" stroke-width="3"/>
+<circle cx="108" cy="697" r="20" fill="#263148"/>
+<text x="108" y="705" text-anchor="middle" fill="#fff" font-size="22" font-weight="800">4</text>
+<text x="150" y="702" fill="#1d2738" font-size="31" font-weight="800">04 · Independent verification</text>
+<text x="150" y="740" fill="#1d2738" font-size="26" font-weight="650">Test the exact artifact and evidence bytes</text>
+<text x="150" y="775" fill="#1d2738" font-size="24" font-weight="500">Issue / verify; reject changed evidence.</text>
+<path d="M600 794 v17 m-10 -7 l10 10 10 -10" stroke="#263148" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60" y="819" width="1080" height="142" rx="24" fill="#ffd2b3" stroke="#263148" stroke-width="3"/>
+<circle cx="108" cy="864" r="20" fill="#263148"/>
+<text x="108" y="872" text-anchor="middle" fill="#fff" font-size="22" font-weight="800">5</text>
+<text x="150" y="869" fill="#1d2738" font-size="31" font-weight="800">05 · Use the result</text>
+<text x="150" y="907" fill="#1d2738" font-size="26" font-weight="650">First independently passing candidate</text>
+<text x="150" y="942" fill="#1d2738" font-size="24" font-weight="500">Keep useful failures; measure time, cost, quality.</text>
+<text x="60" y="1027" fill="#44506a" font-size="23" font-weight="650">Local protocol · not a model host · synthetic benchmarks are not real AI performance</text>
+</g></svg>

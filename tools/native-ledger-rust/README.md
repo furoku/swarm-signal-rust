@@ -1,0 +1,7 @@
+# Native Rust engine
+
+This is the native coordination engine used by the root `./swarm-signal` launcher. The internal package name/version is retained as `swarm-native-ledger-research 0.1.0` to identify the exact tested implementation. The historical direct-binary version text is retained to preserve the identical verified binary; the root launcher reports the public product v1.1.0 and validated native identity. It implements deterministic offline demo, receipt/routing ledger, authentication, completion audit, SQLite durable authenticated journal, scoped page/feed, loopback transport and file certificate CLI. The root launcher is Rust-first; no transparent Python fallback.
+
+Build with `cargo build --release --locked` and the platform's supported system libraries (Linux SQLite/libcrypto; macOS system SQLite/CommonCrypto/Security). Use the [main technical guide](../../docs/technical/RUST-FIRST.md) and [verification evidence](../../docs/RELEASE-EVIDENCE.md) for entry commands and test scope. Tests use the source tree's compatible Python reference scripts: set `SWARM_REFERENCE_ROOT` to that directory. Python is for test oracles and explicitly retained utilities, not required to execute native commands.
+
+Default dispatch policy is unchanged; `SWARM_RESEARCH_IDLE=recent` opts into experimentally measured cache-local worker reuse. `SWARM_RESEARCH_PROFILE=1` emits aggregate timing and counts only. Mixed concurrent throughput remains unmeasured. Neither option alters authentication, eight-worker admission, deadlines, external tamper detection or audit checks.

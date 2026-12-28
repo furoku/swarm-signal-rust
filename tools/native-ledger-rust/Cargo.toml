@@ -1,0 +1,12 @@
+[package]
+name = "swarm-native-ledger-research"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+serde_json = { version = "=1.0.145", features = ["arbitrary_precision"] }
+base64 = "=0.22.1"
+libc = "=0.2.192"
+[profile.release]
+opt-level = 3
+strip = true
+overflow-checks = true

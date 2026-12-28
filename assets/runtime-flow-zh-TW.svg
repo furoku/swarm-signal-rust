@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1050" role="img" data-version="1.1.0" aria-labelledby="title desc" xml:lang="zh-TW"><title id="title">Swarm Signal 的運作原理</title><desc id="desc">獨立探索 → 有價值的證據 → 通過驗證的成果</desc><rect width="1200" height="1050" rx="30" fill="#fffdf4"/><g font-family="system-ui,-apple-system,BlinkMacSystemFont,Noto Sans CJK JP,Noto Sans,Arial,sans-serif">
+<text x="58" y="72" fill="#1d2738" font-size="42" font-weight="800">Swarm Signal 的運作原理</text>
+<text x="60" y="116" fill="#1d2738" font-size="27" font-weight="500">獨立探索 → 有價值的證據 → 通過驗證的成果</text>
+<rect x="60" y="151" width="1080" height="142" rx="24" fill="#f8d77e" stroke="#263148" stroke-width="3"/>
+<circle cx="108" cy="196" r="20" fill="#263148"/>
+<text x="108" y="204" text-anchor="middle" fill="#fff" font-size="22" font-weight="800">1</text>
+<text x="150" y="201" fill="#1d2738" font-size="31" font-weight="800">01 · 獨立探索</text>
+<text x="150" y="239" fill="#1d2738" font-size="26" font-weight="650">A：畫面繪製　B：記憶體　C：資料　D：其他實作</text>
+<text x="150" y="274" fill="#1d2738" font-size="24" font-weight="500">分享之前記錄不同假設。</text>
+<path d="M600 293 v17 m-10 -7 l10 10 10 -10" stroke="#263148" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60" y="318" width="1080" height="142" rx="24" fill="#b2d9eb" stroke="#263148" stroke-width="3"/>
+<circle cx="108" cy="363" r="20" fill="#263148"/>
+<text x="108" y="371" text-anchor="middle" fill="#fff" font-size="22" font-weight="800">2</text>
+<text x="150" y="368" fill="#1d2738" font-size="31" font-weight="800">02 · 分享有價值的失敗</text>
+<text x="150" y="406" fill="#1d2738" font-size="26" font-weight="650">重現測試發現記憶體突增</text>
+<text x="150" y="441" fill="#1d2738" font-size="24" font-weight="500">只傳給相關路徑，並記錄實際收件。</text>
+<path d="M600 460 v17 m-10 -7 l10 10 10 -10" stroke="#263148" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60" y="485" width="1080" height="142" rx="24" fill="#d2c5f2" stroke="#263148" stroke-width="3"/>
+<circle cx="108" cy="530" r="20" fill="#263148"/>
+<text x="108" y="538" text-anchor="middle" fill="#fff" font-size="22" font-weight="800">3</text>
+<text x="150" y="535" fill="#1d2738" font-size="31" font-weight="800">03 · Rust 認證帳本</text>
+<text x="150" y="573" fill="#1d2738" font-size="26" font-weight="650">HMAC · 行為者鏈 · SQLite WAL</text>
+<text x="150" y="608" fill="#1d2738" font-size="24" font-weight="500">範圍限定 feed、收件、採用或拒絕。</text>
+<path d="M600 627 v17 m-10 -7 l10 10 10 -10" stroke="#263148" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60" y="652" width="1080" height="142" rx="24" fill="#a5dfc3" stroke="#263148" stroke-width="3"/>
+<circle cx="108" cy="697" r="20" fill="#263148"/>
+<text x="108" y="705" text-anchor="middle" fill="#fff" font-size="22" font-weight="800">4</text>
+<text x="150" y="702" fill="#1d2738" font-size="31" font-weight="800">04 · 獨立驗證</text>
+<text x="150" y="740" fill="#1d2738" font-size="26" font-weight="650">測試真正的成果物與證據位元組</text>
+<text x="150" y="775" fill="#1d2738" font-size="24" font-weight="500">發行及驗證認定書，拒絕竄改。</text>
+<path d="M600 794 v17 m-10 -7 l10 10 10 -10" stroke="#263148" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60" y="819" width="1080" height="142" rx="24" fill="#ffd2b3" stroke="#263148" stroke-width="3"/>
+<circle cx="108" cy="864" r="20" fill="#263148"/>
+<text x="108" y="872" text-anchor="middle" fill="#fff" font-size="22" font-weight="800">5</text>
+<text x="150" y="869" fill="#1d2738" font-size="31" font-weight="800">05 · 運用成果</text>
+<text x="150" y="907" fill="#1d2738" font-size="26" font-weight="650">選擇首個獨立通過測試的候選</text>
+<text x="150" y="942" fill="#1d2738" font-size="24" font-weight="500">保存有用的失敗，測量時間、費用、品質。</text>
+<text x="60" y="1027" fill="#44506a" font-size="23" font-weight="650">本機協作協定 · 不是 AI 啟動主機 · 合成測試不代表真實 AI 效能</text>
+</g></svg>

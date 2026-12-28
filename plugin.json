@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Swarm Signal"
+  },
+  "description": "Design, plan and evaluate independent AI swarms with a shared real-time event layer, evidence-based selection, resource bounds and stop conditions.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "category": "Developer Tools",
+        "composerIcon": "assets/swarm.svg",
+        "defaultPrompt": "このプロジェクトをSwarmで攻略するため、目標・独立探索・共有イベント層・検証と停止条件を設計し、最小規模で比較検証して。",
+        "developerName": "Swarm Signal",
+        "displayName": "Swarm Signal",
+        "logo": "assets/swarm.svg",
+        "longDescription": "独立探索、選択的な証拠共有、受領・採用、認証付きローカル台帳、独立検証を支えるスキル。Rust-first CLIと明示的なPython互換ツールを同梱。エージェント起動・新規権限は付与しない。",
+        "shortDescription": "分散AIの観測・競争・収束"
+      }
+    }
+  },
+  "name": "swarm-signal",
+  "version": "10.1.0"
+}

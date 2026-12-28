@@ -1,0 +1,2049 @@
+{
+  "format": 1,
+  "product": "Swarm Signal",
+  "version": "1.1.0",
+  "license": "MIT (owner-created software and documentation; third-party notices separate)",
+  "scope": "Clean source snapshot: no repository history, binaries, runtime databases, real keys, private logs or internal project evidence.",
+  "entries": [
+    {
+      "path": ".codex-plugin/plugin.json",
+      "sha256": "6348dbd2412fc8242179e44b57577478e3cc11d2b31ae5873f3b4f2d92a75c82",
+      "size": 1074,
+      "mode": "0644"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "64e22eaf21f08f5fb51656aabc1c2c058b1f8f0a7b37dc6545b9d56cac56244f",
+      "size": 124,
+      "mode": "0644"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "10923b4f243fc8646e75a721f3fdaca45edf67d694e9063350a98f1a77a73ee8",
+      "size": 1245,
+      "mode": "0644"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "af3d2a31ff82f338c581fc4f7d940b12486b90dcc2b46edbdc7e33cc3c4af3a8",
+      "size": 1258,
+      "mode": "0644"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "5447f92c68b01a4bf2a75a963a0b6dfdb45dbfb22adfeeb4760948417fe733af",
+      "size": 1077,
+      "mode": "0644"
+    },
+    {
+      "path": "PRODUCT-VERSION.json",
+      "sha256": "1a38512c52c68e07293372f62a5d3d8bc94dd86c8da47779248c39a4776a2b7f",
+      "size": 1058,
+      "mode": "0644"
+    },
+    {
+      "path": "README.md",
+      "sha256": "df341273cc5ecdc4f7efc34ea096b48ec1985b89cface914ea281ded4708a413",
+      "size": 7508,
+      "mode": "0644"
+    },
+    {
+      "path": "THIRD-PARTY-NOTICES.md",
+      "sha256": "add8c2b8e65c3dd0af184c1311a611661946bbf5dcac3dff8d033f1c4a1939c4",
+      "size": 1215,
+      "mode": "0644"
+    },
+    {
+      "path": "assets/runtime-flow-en.svg",
+      "sha256": "533440197fe3c8c4c6927e8f0e42e613aa75d546c19871b1b3605f67be1ee245",
+      "size": 4397,
+      "mode": "0644"
+    },
+    {
+      "path": "assets/runtime-flow-ja.svg",
+      "sha256": "552c0867b05dfdd709d5297c5e3e8cfc310248550badc8b2fab49353a825c0a8",
+      "size": 4475,
+      "mode": "0644"
+    },
+    {
+      "path": "assets/runtime-flow-ko.svg",
+      "sha256": "0691e5c0f71cf22b15338a0e54bee5dc658bacd2f1bc4d04e151821bd0015bfb",
+      "size": 4449,
+      "mode": "0644"
+    },
+    {
+      "path": "assets/runtime-flow-zh-CN.svg",
+      "sha256": "792f742d9b31f86dde8b51d863aaf7b4b33617d775aac52a6994a36f910b0648",
+      "size": 4377,
+      "mode": "0644"
+    },
+    {
+      "path": "assets/runtime-flow-zh-TW.svg",
+      "sha256": "0dcb08ecd8501d524fc4658edb598c7c71e2d06a86513248b1faa387983a810e",
+      "size": 4398,
+      "mode": "0644"
+    },
+    {
+      "path": "assets/swarm-overview-en.svg",
+      "sha256": "1d2b50712d359f7071bb6a9bc772603c9267330ff4fe7332d731f8a370c130f5",
+      "size": 4809,
+      "mode": "0644"
+    },
+    {
+      "path": "assets/swarm-overview-ja.svg",
+      "sha256": "1d5011a70a1ab49f6eb15f862cdd1c3961928862d123c4900191d744a2785cfc",
+      "size": 5031,
+      "mode": "0644"
+    },
+    {
+      "path": "assets/swarm-overview-ko.svg",
+      "sha256": "305f662f18fe1c4377a8e37ec6889aa0fb79a710f11396cbfa71848167bc74c0",
+      "size": 5088,
+      "mode": "0644"
+    },
+    {
+      "path": "assets/swarm-overview-zh-CN.svg",
+      "sha256": "c739a6b171967d5225c3dcf639ce9e421e145511b5c9c051691f3a5deaaff0aa",
+      "size": 4902,
+      "mode": "0644"
+    },
+    {
+      "path": "assets/swarm-overview-zh-TW.svg",
+      "sha256": "821a97bf2dd45f8a3e6782fbbd972e57b866e3a440454735019af830f07a36cc",
+      "size": 4917,
+      "mode": "0644"
+    },
+    {
+      "path": "assets/swarm.svg",
+      "sha256": "6514c5c69f28834388bfdf69f4dad6accf117c024d40e1b5931c2a93a81791f4",
+      "size": 541,
+      "mode": "0644"
+    },
+    {
+      "path": "docs/RELEASE-EVIDENCE.md",
+      "sha256": "e5082f840c0e7f6762e32fa257114c6d87504c0a6d89641d8ecfa73d1649c268",
+      "size": 4991,
+      "mode": "0644"
+    },
+    {
+      "path": "docs/hard-problem-scaling-evidence.md",
+      "sha256": "df876e5fb04a945d4676dc5a9087339c4d5aa4c82f5e3030cd16f3f12e4b53cc",
+      "size": 4975,
+      "mode": "0644"
+    },
+    {
+      "path": "docs/ja/README.md",
+      "sha256": "02bfc8f5f6445026d934ae7fc1eaac5c08c5616f0785826a0988a28959659f06",
+      "size": 6004,
+      "mode": "0644"
+    },
+    {
+      "path": "docs/ja/TECHNICAL.md",
+      "sha256": "c6dbb748b79e7ecd7aaef1c533e5342a37ed73a24ef58ced35ac07826d85283d",
+      "size": 70660,
+      "mode": "0644"
+    },
+    {
+      "path": "docs/ko/README.md",
+      "sha256": "badc9eb257bd1331b4e92dd8664f6c5769efb9485b43c2f8b098a6aa0b3e07f1",
+      "size": 5378,
+      "mode": "0644"
+    },
+    {
+      "path": "docs/ko/TECHNICAL.md",
+      "sha256": "3dc182134a335d1dc376d63598a4927e177b034dc8d9756b38ec78dd4fbf649d",
+      "size": 67964,
+      "mode": "0644"
+    },
+    {
+      "path": "docs/technical/AI-INTEGRATION.md",
+      "sha256": "1b9be1bef506ebc3e4642ca1a89349d65a415ce344467be6bf6297db6396ced0",
+      "size": 31849,
+      "mode": "0644"
+    },
+    {
+      "path": "docs/technical/RUST-FIRST.md",
+      "sha256": "d1c97ddead1abfc05d975079600e1a0bb2a1a5778b3076bd035ffd198f4bb5dd",
+      "size": 10403,
+      "mode": "0644"
+    },
+    {
+      "path": "docs/technical/architecture.md",
+      "sha256": "ef46a6a9c1421888dfc73c689ebc35f8ac180854848e90c92a5f4aff2b966248",
+      "size": 30601,
+      "mode": "0644"
+    },
+    {
+      "path": "docs/zh-CN/README.md",
+      "sha256": "178abe50198e7ba6e0ed02b78eca6a870d110995b2ce8141cde2bbe9154ad05c",
+      "size": 4517,
+      "mode": "0644"
+    },
+    {
+      "path": "docs/zh-CN/TECHNICAL.md",
+      "sha256": "7a1811a416e0a90049061135215ca2d0878ef07aa91283ab437e2115c15e6969",
+      "size": 58138,
+      "mode": "0644"
+    },
+    {
+      "path": "docs/zh-TW/README.md",
+      "sha256": "12c6c99c3b75a8a1c6dd896b40105c6969d7fdd69866d9ccbaa199018b12e34d",
+      "size": 4770,
+      "mode": "0644"
+    },
+    {
+      "path": "docs/zh-TW/TECHNICAL.md",
+      "sha256": "65c08f8c5ec875f654fdcf2d98a38893ec26383f3a136201de4636bfe4be9708",
+      "size": 46006,
+      "mode": "0644"
+    },
+    {
+      "path": "plugin.json",
+      "sha256": "85faf4692d71ca5b739f98cede49f6a748fced8105a1a4a5b99743fd9fcff60a",
+      "size": 1199,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/SKILL.md",
+      "sha256": "0f11b4df091e8f11f209484e68668c7cff2a0e51501df322ad5f4e2765bedcfa",
+      "size": 13713,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/certified-workflow.md",
+      "sha256": "25f0c7e3e1a847c77625fce6e192ba4a42c001f311d881f4b5eb250ee7a5e721",
+      "size": 6723,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/correction-ledger.md",
+      "sha256": "20d1dc4a96777385f2d8594c693221d6823a4af7ad1b7ec360a8f97335c4f3e9",
+      "size": 2802,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/coverage-audit.md",
+      "sha256": "7cfc9bcfa0d0d3ad7ac72ca02ecfba760cb2036a0f369e2bf570e9b307b61cfa",
+      "size": 1661,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/delta-stream.md",
+      "sha256": "69162f477f12dcfe4b6f4e86d5f7030417df71e37204087611445a4cac4d6c3c",
+      "size": 1033,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/evaluation-catalog.md",
+      "sha256": "7516d63d2d47aad16090e10df4321fe63cb7bb22b5d753b2880cf34d4624015c",
+      "size": 6164,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/evaluation-policy.md",
+      "sha256": "6cd933415af933ae1327c7b54a3792ec8a5e77138691464b46c788029e36b478",
+      "size": 4753,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/event-layer.md",
+      "sha256": "ebc19e22851684a38f07d32edc4f60659a78de5dd6fac9d5e02e196714fd74f1",
+      "size": 15485,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/experiment-harness.md",
+      "sha256": "40fe491c8bdfe7767782e92f68440e9e95c3184ce24389d6468d73c4ae5b0bd1",
+      "size": 2040,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/host-operator.md",
+      "sha256": "26ae1dae4720f7a29ecd12ba38092bafe3917c52a58857393805d22556d7c803",
+      "size": 2659,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/major-comparison-1.0.md",
+      "sha256": "65c0cfb6f145f85a7f12c5678c49b3d829ae43a2b9ed0e7d2cc7123827cde16d",
+      "size": 1339,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/multiswarm-observe.md",
+      "sha256": "70815f643d97ce4a73d8413f03e7cd48af725bc40cb864efa8b5517b46278738",
+      "size": 1380,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/ready-probe.md",
+      "sha256": "19f05d28d80b15ff51a1c50d5e2c0591ea0545287ad3a02ee81f3336ed5a22d5",
+      "size": 1780,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/real-trial-plan.md",
+      "sha256": "52ccbdfd7e15de5f13b26871c5682c2b6dbfbe64777ad0c5f511a544d691c70b",
+      "size": 10078,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/receipt-wire-b091.md",
+      "sha256": "9283af41a5678ee1e39025ddabe9ed417a66f98a3fa4d63badbc91bf48d631fa",
+      "size": 2028,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/recipient-batch.md",
+      "sha256": "724c50240224f0cd6bcbbc0188c18bd4a7b1f7cbfd05309579dcca2c8b09f02f",
+      "size": 1320,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-0.2.md",
+      "sha256": "a2c93c8c5885b0309bc8fe42954b12c5497adb9b4bded4999301be8b78a350a9",
+      "size": 1485,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-0.3.md",
+      "sha256": "3ea916548739fa9b1c3a4764c240388ff7ce95928ebd061af875de618cfd3dda",
+      "size": 1063,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-0.4.md",
+      "sha256": "8caa49ae61410b5802a49602660a4955f90afedba0c40d6d760f1787dc9fae34",
+      "size": 1141,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-0.5.md",
+      "sha256": "11c17d95bd3e914faac6cae4fd2cc1628582d5768558ec126b2294d3bef608c2",
+      "size": 1083,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-0.6.md",
+      "sha256": "9fe30cd4fed91f4768e6012bbc39ffb29c2b73de5dcecdfa8c418155f264a4c0",
+      "size": 1257,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-0.7.md",
+      "sha256": "7e65b7442613233ebb87422bcb18adbf39e8393af06f1a137607d1880460e43f",
+      "size": 969,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-0.8.md",
+      "sha256": "4e88a94053bd382e7bf00e43f3a55fb5488f7252a4afaa1b2f52f71fdea66ba9",
+      "size": 1173,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-0.9.1.md",
+      "sha256": "a3d6115fcb9efefd6728d01185d9655f88e7eb9b1978425e9d91857707019321",
+      "size": 1582,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-0.9.2.md",
+      "sha256": "61dc05d137e1987fbf48c32ae6992cf1b0fd2f334b99c4cdd52f716104da1ea5",
+      "size": 3730,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-0.9.3.md",
+      "sha256": "1833ff21d785440705158763ad1314441f71858db1c6d98b126e37ead7bbbda9",
+      "size": 2486,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-0.9.4.md",
+      "sha256": "4e33e16a01fcacf2d7aa36b099d2f574944e0234c534e8dfd191f8192d97c1f2",
+      "size": 4823,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-0.9.5.md",
+      "sha256": "52bb82d2332ed8cb73dfd735346260c40415cb73e43bf618f2e2eed0a3851676",
+      "size": 2317,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-0.9.6.md",
+      "sha256": "e90623811ca2fceefc10df40c66b330f85d463bc4d5c43a49ab4177b277dc842",
+      "size": 2096,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-0.9.7.md",
+      "sha256": "c013260b1401815b26f7564dfd69e120b4acc0c8d5ae62b77030d4d3127ef089",
+      "size": 1699,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-0.9.8.md",
+      "sha256": "6c12568b684b72f51e429f1840837179e81a5e530b797d6049a6d8a0756b0e89",
+      "size": 2174,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-0.9.9.md",
+      "sha256": "3d88e7ff011e908c7b1aef962cf3093c2d841d6f757d636c07156c73fb574179",
+      "size": 4811,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-0.9.md",
+      "sha256": "c82bd05446d1af5d0a350bdb270b91eaa167352c5e3ccda48018237a6293a6ea",
+      "size": 1700,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-1.0.0.md",
+      "sha256": "10b356e6df7706f11377ce0fb8cb0ecb21d7679944a1bcc83094fbbdd4d390e4",
+      "size": 8972,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-1.1.0.md",
+      "sha256": "f89b7740ceb53a6017d1aa1c00da68762a6523880583a299a4b905fbe493cb81",
+      "size": 880,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-1.2.0.md",
+      "sha256": "e1d87226de224f47567cf948644046a6d11e2d907e5265b6f17e52771928a4bd",
+      "size": 947,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-1.3.0.md",
+      "sha256": "2aca58c5674983ef8246fd27dd933c027df83309c0058ca11c5b203375564581",
+      "size": 884,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-1.4.0.md",
+      "sha256": "36507f809829af733dc50fa8adc7d4c3965df18467d17ba9b3632ba6dcb18b9c",
+      "size": 1032,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-1.5.0.md",
+      "sha256": "a7e9a47e2ce308aeb54f4cbb8fcba46edb8ecd4f78aefde691406de089b2e4fa",
+      "size": 1021,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-1.5.1-1.5.3.md",
+      "sha256": "325e49fc002c50667f02af02b45f960261aea95cf4763080864a14fb15fd62b0",
+      "size": 1262,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-1.5.4-1.5.5.md",
+      "sha256": "3b93c1113771fad77356f65a5876aabde845ee2249c6912a0694c5c96382a3e0",
+      "size": 900,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-1.5.6.md",
+      "sha256": "148058b9a7b5112f19324ef641e43aa9414cf0b489daeb9a490b3d64706d3918",
+      "size": 664,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-1.5.7.md",
+      "sha256": "ba24f27d6e85a3ecc9a7ea35a5e0d7db9444a6d27a927a10fb21757c6b6b916c",
+      "size": 1028,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-1.5.8.md",
+      "sha256": "a0f57c957612fd6e90647dccd1fcdf4f7e5da04d1fb6670f614c4d19ba41328e",
+      "size": 1079,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/release-1.5.9.md",
+      "sha256": "aa0667337da0c9cc5b5f37fb86b697e14682f83ca260a8e5948a421702a47f80",
+      "size": 1397,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/research.md",
+      "sha256": "78cb98772e0b1924cacafa5ad53e9bd3157b1c92c6c42e21d1b4f52cd92535a8",
+      "size": 4964,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/selective-sharing.md",
+      "sha256": "0382f2a7d1585a7dfdd45fce4a6ab62f841ef6afe84c915e93eb9df09017d962",
+      "size": 1813,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/synthetic-report-readiness.md",
+      "sha256": "16825305ec08de9993d147be59346a0661125c5253ef9be81436d539b9bfbe20",
+      "size": 4851,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/usage-receipts.md",
+      "sha256": "d0188e5e20be98387ddd0098f437661e3fb57a0c8c55fe65e3ef9636060ad426",
+      "size": 7714,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/references/warning-audit.md",
+      "sha256": "6277cf37028f24b57dcc12fced5f4995d1291dcc6ef007662f82f1aca1500ad3",
+      "size": 1087,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/adversarial_minority.py",
+      "sha256": "f36171871bd563ab2eb92741acf9de6959fe4ad17c52c6d7bf51cd1e83ed282b",
+      "size": 7746,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/append_observed.py",
+      "sha256": "1283e0570a0d18a69da038f1903f1dbfd94bdac12308a2e838cadfcbe459a6f1",
+      "size": 3307,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/auth_gate.py",
+      "sha256": "0bd51fd8ff685550d4b9798af56121d3d32a4d7b35bce03102dce7dd868b7fe3",
+      "size": 12075,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/bench_v42_prefix.py",
+      "sha256": "a4d89a8357885c9f650820f692079933fb6de764a28952fb973fd5a3c4590918",
+      "size": 4038,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/bench_v43_prepared.py",
+      "sha256": "4dc995f3f97477f9cbe1b5c6915bc5b3f059dc6f43eaf8685c909599881bd81d",
+      "size": 2218,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/budget_partition.py",
+      "sha256": "cab98cf3197a2c66b0dbc47d2a338c2b6d66c5fa011200a415f44ae6da6c61ad",
+      "size": 3667,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/certificate_gate.py",
+      "sha256": "143bf755f882996da2be7573ae6ea8ebbdf099c7da17185c772b60347851ea11",
+      "size": 9382,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/competition_run.py",
+      "sha256": "38dc5e5b2658ad1abfd851a05a8517cec5e040569cb095eabcaf73c106065bc0",
+      "size": 11003,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/completion_gate.py",
+      "sha256": "3971273c5200ae67cee9220cc99bc7a5cf6785e23433169802d31c56b339b24d",
+      "size": 10992,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/contribution_attribution.py",
+      "sha256": "893c54cfbfab39cf6a9a1182951cc498b67f891d7ee01fcdbd9c1d188b9c5ca5",
+      "size": 17041,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/correction_ledger.py",
+      "sha256": "577752ce01812c36869d17af5636bdd07b96873118dd98154616391c9dde9a52",
+      "size": 24218,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/correction_provenance.py",
+      "sha256": "66a26f38c89000ec16c54fe5c2a3e4727bf06dd9bc391d93fb368f7aabde7d10",
+      "size": 13658,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/coverage_audit.py",
+      "sha256": "f637b81e5b55cf52b1b0c963cc9688869bcd0809d4de3593c2cee3223eca328b",
+      "size": 17882,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/delta_codec.py",
+      "sha256": "22d311c213410b79958926554dfd76ce64102c6a4dd72da554905b065c06c0b8",
+      "size": 11601,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/delta_stream.py",
+      "sha256": "79f1ff3f7bf76084d876cf016912fc4e661d725846f18a5fb0c4f7bbcb865188",
+      "size": 1313,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/dependency_aware_server.py",
+      "sha256": "f6d29162e2ae900e489f1d5a9c0cc1a7f1ec8d21e14a07ec4e1a2aed5b7eaed4",
+      "size": 4618,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/diversity_gate.py",
+      "sha256": "933c7d8ab391079603b2e13cea2d419414e329794e9d7b86de83cfc488a5d0dc",
+      "size": 3424,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/durable_signal.py",
+      "sha256": "7cf9e8e8224b1d246624f3a659161b8c5c2a1b726357a4bd20e29f59406dced9",
+      "size": 7322,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/early_learning_gate.py",
+      "sha256": "410ca450491e97e38c2ca57e4436465e8a8f334e33a5a93ca0c6ac0149157704",
+      "size": 3431,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/epoch_plan.py",
+      "sha256": "35791e3f135fd5331ef0e423e5fcf155a5c27db79b4c1cb919eaad46c830f7ed",
+      "size": 2373,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/evaluation_catalog.py",
+      "sha256": "cc2879271a21055ea36c12d15105939f36978c176817625d81ca707020e6cd2c",
+      "size": 12804,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/evaluation_policy.py",
+      "sha256": "2d34978e1b5817fdb4a93ea7b6cbf91c0be29b5bcec0a083712e0569932740a0",
+      "size": 12499,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/evidence_bus.py",
+      "sha256": "436b3ad1ef250c9c56843ed837dc72333296b36a41c13c26e04f54e26bae02bd",
+      "size": 5769,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/evidence_scope_gate.py",
+      "sha256": "4fe49fe733bff8727c7b18ee27a48332f167612a4a9b539c5d97dfc9cd8c75c1",
+      "size": 6028,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/expected_completion_guard.py",
+      "sha256": "51f6cba60f85ef96e1b48343793805401440a8adc7030b976b86261d6a428a1a",
+      "size": 8184,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/experiment_harness.py",
+      "sha256": "4ad92f6eb546811d0ce5b39845aaed648efb869902ce113bf77568f6c5fe54db",
+      "size": 44971,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/exploration_floor.py",
+      "sha256": "73bdf51feaaa0d10388e55c30e41782bc4feeecc266ecfad7cc03e1820f7dacf",
+      "size": 9716,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/factor_contrast.py",
+      "sha256": "d5a68321361ee8af257ff787df9dc9dec4ef4cab864546bb6c5488f2a9139426",
+      "size": 2200,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/failure_card_lifetime.py",
+      "sha256": "3f6eaba2a94d9860627d4c590c245e2c931fd5084244f449ade69f74f312b876",
+      "size": 6988,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/failure_card_v2.py",
+      "sha256": "87ce693795e9ab808c68d93d780c763c39b42f4276dd4db617dac533f47b6313",
+      "size": 13732,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/failure_link_audit.py",
+      "sha256": "1a14540303b139d1d482a46b4da4bb504df612a4fddc7a5d7e29463b285e513d",
+      "size": 15719,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/focus_estimator.py",
+      "sha256": "48624ab0995766f829a0035e828e74df0e76f3b704cc3c63b3676fe13857a3a0",
+      "size": 4625,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/host_capability.py",
+      "sha256": "3e3dd963ec0798c2e85ef1955ebead625824a922f46c49e828ea05762f7e8f59",
+      "size": 3463,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/hypothesis_similarity.py",
+      "sha256": "5e4d5105914ba12ab97b20a5176474fb941b11fffd41622652fa76d9965016bd",
+      "size": 7283,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/initial_hypothesis_guard.py",
+      "sha256": "900b87177642dcd17cd15450a7a5e1507c6eaabfa9aa454b9506c336648e583f",
+      "size": 3688,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/initial_hypothesis_probe.py",
+      "sha256": "c0088ccb96b91c7a0d57cb434ebf12a9a3071cf369b13114dd34d5e5eae27286",
+      "size": 1752,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/journal_gate.py",
+      "sha256": "4bb6cc703433a0d9bd608b42a3537230ce661609984228f663426803dc51cfcc",
+      "size": 26194,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/lifetime_highwater.py",
+      "sha256": "e0ee3885f351cc6a7a9b2f2a5a2e04e2bfd68dd9aa6e9cd12e8af56aae41feb0",
+      "size": 4388,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/loop_advisor.py",
+      "sha256": "a0afbffa88359d790d8c0b62a5449f7a5e3f9d215ec92083fa15d92d5037d3a3",
+      "size": 6006,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/multiswarm_observe.py",
+      "sha256": "7c9b56679d0ceef7fc0e30da2ea85aa177e327f20fc5f91690ab9f5fcd2de42e",
+      "size": 4083,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/native_adapter.py",
+      "sha256": "12d60e60e4b3876cbf53f0617922f533c23a8f673116022888aaf3b853aeedb4",
+      "size": 2544,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/observed_failure_comparison.py",
+      "sha256": "3bf1b92e350e55f9f60828778c1776ec2913cedbb9ab89b111d14f7b8df68016",
+      "size": 5737,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/performance_gate.py",
+      "sha256": "d4825a0d591d73eeb22038d689bce362387ac22c4f6734448192dc7db03a6644",
+      "size": 9678,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/phased_sharing.py",
+      "sha256": "6a40321dce5a8068fd8e061a411323c42461fc507f13319a97b66ab066357635",
+      "size": 9071,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/process_supervisor.py",
+      "sha256": "a71d7c4d61f514897b181d2f451ced0d32ac7f7cec527d91d70feb8e1ebc1444",
+      "size": 10530,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/proposition_ledger.py",
+      "sha256": "5f7e600a4b41be9a040fcecef2456c099f8b0869a42b6db5b9682f74efa2e9aa",
+      "size": 15453,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/public_failure_card.py",
+      "sha256": "c5d0a4ae7de2117a54b35ddecdb3da065f3e12752fb1ed579988927f7be0c460",
+      "size": 3380,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/ready_probe.py",
+      "sha256": "9af6fc65640d142b52f59d17d4645a5953190d958a3b3ea06d3c15a1b3831454",
+      "size": 5843,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/real_trial_plan.py",
+      "sha256": "effa1d3aba3ab23ea7b0aeae8abab86c0af723b2b78f6fd4645bdb2706d5eeb2",
+      "size": 14387,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/receipt_ledger.py",
+      "sha256": "bc63096b4eba9a74b27adcc62ce97ca3c1c62e85542cfb80abc11f00ce8f1c20",
+      "size": 14782,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/recipient_batch.py",
+      "sha256": "8d43d87f84109a3738f67533c8c65958cca32bd3b20e99bfec5611ac79a50826",
+      "size": 2341,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/recipient_eligibility.py",
+      "sha256": "f551d42799ed99f9157e2ef89215fdebc76c9b7dafb51a5993870915a43e9a30",
+      "size": 1961,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/reexploration_budget.py",
+      "sha256": "15df044ce1e908a2a2ac7f5d63f734b861323242fc5a3d1aacad8faf098834a4",
+      "size": 4360,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/regression_matrix.py",
+      "sha256": "3e9b5ad0396c822069972c902e19d98c7b8a150dce0302a64cedba94cf9280a2",
+      "size": 8323,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/replica_sync.py",
+      "sha256": "d9b7721d466b6f0c895cc38e60100eb436b0e4388ca81585047d37b0b0873d7d",
+      "size": 13152,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/reproduce_scope.py",
+      "sha256": "94abacbcb8e66b786d4a615606830921f4d63b49f3bc83b9e72b7878009e297f",
+      "size": 5690,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/route_ledger.py",
+      "sha256": "008e98006aba709a07329a4bb4661e1575f31c830c8a92434a1caac4d75a2207",
+      "size": 12341,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/sharing_comparison.py",
+      "sha256": "bee2fb61da34f5a907eef8193a75ad30d5a70562b5abd4b92d2edef6f279b00d",
+      "size": 12307,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/signal_demo.py",
+      "sha256": "1def4e1073153b06639ff6590bf79a9a75d0a8f7a9e77c5eada8d6661396d77e",
+      "size": 13721,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/swarm_cli.py",
+      "sha256": "75808fdc213c3de6cc6b5569b52a72dc0f7930884542dd665bfe763114dd774f",
+      "size": 15003,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_adversarial_minority.py",
+      "sha256": "71f02d29b9d13199c493f9c51c9f8c9826a4739f0de4f3ddf9b54013f88dbdc2",
+      "size": 2459,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_append_observed.py",
+      "sha256": "a0d64e44b4d0d80a38f9eed87d02e7dedfd5a61ae26b54fcc245259e61d5cd5d",
+      "size": 3456,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_auth_gate.py",
+      "sha256": "f9d529e4626688c97a7ccddab0e4b6b1fd1cc625e5cc6b939d6688039ffa44ad",
+      "size": 5491,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_budget_partition.py",
+      "sha256": "282b4dc590325a0cc69038dff98f48d8af6df50788dc434cfcc8422de3e1cdf9",
+      "size": 4011,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_cached_page.py",
+      "sha256": "e2d3dad30539525e4cea6d5d02d06891287dbe6bffba72964844689b76809170",
+      "size": 4589,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_certificate_gate.py",
+      "sha256": "f7412cb15e631ca2e710ae20d701df9e7303c5c145fe9e6736d31f2005cc17f8",
+      "size": 6893,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_competition_run.py",
+      "sha256": "9c241f247c4ba83849a37d5f01ca33338334f58535ac4e91f1fd80a858149cf9",
+      "size": 5002,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_completion_bounds.py",
+      "sha256": "fa057e9f516a180a92574547cffd5a336fe37e5a217b1c77197bb5d817b0d031",
+      "size": 755,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_completion_gate.py",
+      "sha256": "b075d33f3f6034957d1157fdd266467e498cce11a9d7f0fc3b0cbb66ad41936c",
+      "size": 4992,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_contribution_attribution.py",
+      "sha256": "b9ca1aa7d38ac7b3bca18888cf830a0deb78570318cd50f5a9f3843b1e9df5a9",
+      "size": 4525,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_correction_ledger_v096.py",
+      "sha256": "3c1e095e45151a5ca68141cb7ef9ad037aa330ba7510236ab6754cffa29d0c93",
+      "size": 8085,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_correction_provenance.py",
+      "sha256": "f78240637ad03ece7be39d3d286d8295dbdb91162c1901dd1b05e97a489e208a",
+      "size": 8100,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_coverage_audit.py",
+      "sha256": "d919c9b99c442ff89afedd30b30e5eb2a85df1dbc2e2e6238575e108ad539c5b",
+      "size": 10358,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_deadline_b.py",
+      "sha256": "021bb72a7c52898c970fa378d78e3465e52ac1fa8cf7ee75bc77a607d8bfbd18",
+      "size": 3728,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_deadline_gated_b.py",
+      "sha256": "5f506033ff3e5f9b4481dee525ac1354380927d0c86e8f3e9f26a4b7dbee9b1a",
+      "size": 2024,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_delta_codec.py",
+      "sha256": "5338177166fe825b14f4ddb5f17d3fb3df1f2db7839e4fca60528f7127d773c0",
+      "size": 3761,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_delta_stream.py",
+      "sha256": "acf8c8088983551cc2df3ec2af2969a361fcc23a0ba4e94fb63ff20d8fe7dae7",
+      "size": 1580,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_dependency_aware_server.py",
+      "sha256": "1a66ef1b4339b3f35b63882035ba5322f6b737a7cad965db480592b18edde5f9",
+      "size": 4153,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_diversity_gate.py",
+      "sha256": "da4163d0d2ec7f1ee740f6e537ac1ed89a749749de8fc7b86624bd6a30d36c97",
+      "size": 1944,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_durable_signal_v03.py",
+      "sha256": "fe67ce211c8a18299e55c7c4e203bfecde5f3fe8e7bec3589f497ea54c40665e",
+      "size": 7128,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_early_learning_gate.py",
+      "sha256": "1a7dc866dbffa08bd00661d76d6998c945eb7877ca28d4ab0dd5355abbb87be4",
+      "size": 2381,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_encoding_reuse.py",
+      "sha256": "2e185d5895c93bced4b2800438a286b928c1e21291bbed95be7235aabdaf6cff",
+      "size": 3022,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_epoch_plan.py",
+      "sha256": "fce3afa8de664a4334c40de85dc60d37391667471a837420718a3c41f5190f04",
+      "size": 2599,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_evaluation_catalog.py",
+      "sha256": "d8d98cfceb4de01c37c06448aba425ab0d90e24dc23f813f80151a33c15bceaa",
+      "size": 8413,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_evaluation_policy.py",
+      "sha256": "2590a379e3f22fd218c72224e308944d06ef6ae4f6387e9364bd9a082bc2ff7f",
+      "size": 6342,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_evidence_bus_v04.py",
+      "sha256": "e43da748df8f17861d0946974c867f9bede99f4dc00a99f39149164b90f4db56",
+      "size": 4450,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_evidence_scope_gate.py",
+      "sha256": "9a20166b178b2650d2275513dbf45f909d7a8c3edc0369e6b222aa739baaecdb",
+      "size": 3437,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_expected_completion_guard.py",
+      "sha256": "81863bb3bd5af84cac22497f36263aa62d2168d8b8b1be08c712720d2a1d9eb8",
+      "size": 9550,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_expected_completion_guard_exploratory.py",
+      "sha256": "b96eeb5df49f9a9fdce64768d42034256c18b7113b9912f7be2acf437651466c",
+      "size": 1364,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_experiment_harness_v09.py",
+      "sha256": "c0b6dc3fe07cbcca0e3a3c4239ccadc51a94745c4f5584066e31bfe93ca41154",
+      "size": 4098,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_exploration_floor.py",
+      "sha256": "f02811f0883bd289c6a62fbc619b735a24b3d6299fe0d230c5602a7a9c9e6972",
+      "size": 5205,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_factor_contrast.py",
+      "sha256": "08d8a9be0bd1403947cb1c6c216e08a4df02090e5ea2baced93fdf876e43eb6b",
+      "size": 1759,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_failure_card_lifetime.py",
+      "sha256": "c4276c6ba4da581e6a5cc54118dcabeef63585cee0d1163fd4bee1e1e6a6a8e3",
+      "size": 3993,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_failure_card_v2.py",
+      "sha256": "8605b96bfcb6a7d8c1ff0c8351131d92b786a4079f22d55e0cb0dc0c447db9d6",
+      "size": 8217,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_failure_link_audit.py",
+      "sha256": "6e9fff9cb1e951bd1eb6e2ea1fda2fa5822bbe67c17dfc9c7ad8fad84af08d00",
+      "size": 9587,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_fast_matching.py",
+      "sha256": "eaffc858ddbc83284764549d16ae4963d7abb4be56a5104f965926e19b5917c1",
+      "size": 1466,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_fixtures/baseline_auth_gate.py",
+      "sha256": "5d7fb7bca12fe17a904f5cfe4ebad448b840b14c7649153e1fed9fdf5180671d",
+      "size": 9730,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_fixtures/baseline_journal_gate.py",
+      "sha256": "30dbf0b396c59ba4998b47630f64b50e48ff82fd2f6e6ab2470b08ca6b0a55cc",
+      "size": 24122,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_focus_estimator.py",
+      "sha256": "1e5795cdae863af0d6f897384893f925c1014cf78d89052cdee5151c8f7895ba",
+      "size": 3650,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_focus_loops.py",
+      "sha256": "0a9a4198aa5fbaa2a8c394ddc1e8564880561f12f2172e9454219f6fed0ff53a",
+      "size": 3083,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_host_capability.py",
+      "sha256": "b22952ec5286b5aedef510092060214cc1cce04e0ecd4ac9b9adbc5e8c11919b",
+      "size": 3013,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_hypothesis_similarity.py",
+      "sha256": "75bb4eb195bc2e7da3f29f985aea7d0d863f413a00cf34b4e44a936528984584",
+      "size": 4621,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_initial_hypothesis_guard.py",
+      "sha256": "6f09dea524e8fa7f2f76b4c5e87e8c6dd85d8447e9e528731391b21d5e1a5c2b",
+      "size": 2386,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_journal_gate.py",
+      "sha256": "5842b8148dcd2f37afdfe305d913f3e6d35799b36641a96fcf70d86e2cff0890",
+      "size": 5759,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_lifetime_highwater.py",
+      "sha256": "532ebe485d30efa34c3733ae89ec728d4fa15a370fd513c84f31355a00a6d38b",
+      "size": 3875,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_loop_advisor.py",
+      "sha256": "72387a6e71f1c9ec091b5acff82123fb50cd632d6b90169d99fd0bf019e539e7",
+      "size": 4223,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_matching.py",
+      "sha256": "4c15acb57c0cea4caac2c53ab529a137ba604dcdf8fddfa39d6a3d8a9d6be7b6",
+      "size": 2688,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_multiswarm_observe.py",
+      "sha256": "87c820fea5c775c969a2c16bb1295a3feab7a41fb7d3daae6b7c51a3c4fcbb81",
+      "size": 2349,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_observed_failure_comparison.py",
+      "sha256": "cc902cd24f121b8fb18269e4855f642031a66b8f48f24033f016c0aeb88c3df8",
+      "size": 3457,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_page_selection.py",
+      "sha256": "c250a34ebbf5364e2b16398cab1d1440cc4a45c44988b343f7c1565be54007ec",
+      "size": 2516,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_performance_gate.py",
+      "sha256": "a02987cf191e592f63fdb4b1e3ccd5c4f309bad362c8b6ad11b1802bd7289019",
+      "size": 4014,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_phased_sharing.py",
+      "sha256": "20c8a67b9b803c21c845c576e3dccf5a349c8588f06396e9b0a01a8120b64e76",
+      "size": 4151,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_prefix_checkpoint.py",
+      "sha256": "aff0edba948fcdbe19308b803839d45b40758062ec06eb375c5c1c4f9e04b1a2",
+      "size": 3090,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_prepared_signing.py",
+      "sha256": "336cd75c185b1717615116d359ac2705755866954ecb6e09b20d24d6bcf99dd0",
+      "size": 4898,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_process_supervisor.py",
+      "sha256": "fac7188b204f7fdec39d2a836148aa3c1304c66ea78bb36403eb596169a1759c",
+      "size": 4703,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_proposition_ledger_v093.py",
+      "sha256": "1cbc9998e602ca163c36ed8aa75bd9ab4a24e2edbf0fa99264871c28eb7aacfa",
+      "size": 5928,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_ready_probe_v093.py",
+      "sha256": "02c0a8d21bed06d789aac088b605c02fb3af5c9aa8454e6b3846b06151a91776",
+      "size": 4240,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_real_trial_plan.py",
+      "sha256": "1427557edd17d17d02999b08656f403ed9e2de9ac9f58d0469adbb33af593878",
+      "size": 9570,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_receipt_ledger.py",
+      "sha256": "192d1de372dd35b2800ff9a5e73eb9916f6a420947386b494c8602ca494f4399",
+      "size": 4209,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_recipient_batch.py",
+      "sha256": "371c6fdb1daccc0cd519b03ea532ba6d503629fd42436a3a1766e0c0f530bc57",
+      "size": 2836,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_recipient_eligibility.py",
+      "sha256": "737f7013c573cb94467f236ed52ddffe140ad63a01dd8514df22de63623b072e",
+      "size": 2431,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_recipient_feed.py",
+      "sha256": "c3dc9c8b6250b8ae77a0ba943e259e1b5663d9943b5ca63dec7f467c61ce6717",
+      "size": 10202,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_reexploration_budget.py",
+      "sha256": "039bde7d8a334235a1bf1a54ecc63b4c141de8c575cb89d23583457442ed08dd",
+      "size": 2465,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_replica_sync_v07.py",
+      "sha256": "deb19a1b771bdf83f22aafd685ecd05e1414b5bc13662548cc90530c7879d019",
+      "size": 6020,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_retention_probe.py",
+      "sha256": "30af03e7e59b9703978f2509a0cbb31644b69fae933c6de3e8c081a871da2353",
+      "size": 4337,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_route_ledger_v092.py",
+      "sha256": "382ea07349421a1a15ae0232ae7846e02f136bf89798df8f8d1831dadb9783dd",
+      "size": 3828,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_sharing_comparison.py",
+      "sha256": "e8d4284871c7293c8ee94268eb7b14dea129f1159fc986a886f04da01f87a2c1",
+      "size": 5956,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_signal.py",
+      "sha256": "ea8da09ea381a8d77e60866802a4027119772097cbf515aa26f8aff785d4b13b",
+      "size": 2764,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_signal_v02.py",
+      "sha256": "fa64d7c39d862fd947bda2e9fd7a9bd42dbe8f55380091b6560821bd772a1771",
+      "size": 7018,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_snapshot_cache.py",
+      "sha256": "dca5508f8a41e960684ddd838e654707c01ea76f87b33e6b7d1132563c6c0b1e",
+      "size": 4538,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_swarm_cli_v08.py",
+      "sha256": "22508941f52d4946d9a2e09b16de4bf10cb879cfdc63eb315ec2fc2d30edb079",
+      "size": 4551,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_transport_gate.py",
+      "sha256": "2904de71092e4e8dc71e211e1f2ed073a37003a63c0dd31a699bd93e6bd2b5c3",
+      "size": 8432,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_unseen_registry.py",
+      "sha256": "1dad5bdeb51faee67241b06a1d3a6b482c3eb0e0204d3dc03ca67dc7e6a81785",
+      "size": 6681,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_usage_receipts.py",
+      "sha256": "a4dd0f4e7085b9b58fed7ea3f13fd0a43ef536690bb0cd0b1119052806e1d24a",
+      "size": 8914,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_v13_plan_binding.py",
+      "sha256": "924714ebe8248bce68c038e485d341dda503d48aff8525b99065d1f65769504c",
+      "size": 4330,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_v13_readiness_c.py",
+      "sha256": "8f236626edaa95b8771dd81c80dbc01c891326fa4f45c31a7cbccdd5c52b1e71",
+      "size": 9958,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_v16_usage_fast.py",
+      "sha256": "ba5f3c0b0485d450c080409b7ddac66959a6e93e835f0c52c2f5df5d23f47ea2",
+      "size": 3478,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_warning_audit.py",
+      "sha256": "a7fa2a20e4a66db9e391707e1df4d86213b82d0b98c8adeec72ccfc4a7aea6df",
+      "size": 2487,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_warning_projection.py",
+      "sha256": "01e6bf3aab84af9c0062cc3ce18d6f5282220b45407095311edd692200c6c691",
+      "size": 3140,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_warning_reconciliation.py",
+      "sha256": "e33e44cf85115d1481c38758ff8e364c23a212de67592e21bb93a04df2c9daed",
+      "size": 4804,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_warning_requirement_summary.py",
+      "sha256": "c824455ce574ba8ecf9edb068875d7ccb2603da825065510e55cba585543471f",
+      "size": 2430,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/transport_gate.py",
+      "sha256": "27e44e9ae4791f9ffc63920f0cbdf55199fd739bbed8d28fd18b7aa5695e0e9e",
+      "size": 14174,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/unseen_registry.py",
+      "sha256": "6f4201c3616a5c7cf2ee23052f0ca88c1d427288004a27194fc08757b947c323",
+      "size": 11880,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/usage_receipts.py",
+      "sha256": "b5847e84e4424ef5b5cb82f63853f90f056b1b8c4dbde7784adffd62061b7473",
+      "size": 15594,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/warning_audit.py",
+      "sha256": "da7547ee4cdec06209d1a36ab18d20ca110214778e978e14569854a74c55113f",
+      "size": 7703,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/warning_audit_cli.py",
+      "sha256": "43bcddfc6e8754fc5300cc989bda6cc5b1b2a8d9afd17c9af907d5a04ee200b3",
+      "size": 796,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/warning_projection.py",
+      "sha256": "25dcdf3e6525d14e4fe86f2f432e654a7e589407acafe3b63b174d03b0ede12e",
+      "size": 3990,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/warning_reconciliation.py",
+      "sha256": "1fb5ba60639e4f7d9e03594020d5f71b61ccc841914ddc80b2280dd0ac264cc8",
+      "size": 11216,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/warning_requirement_summary.py",
+      "sha256": "7dac4592727a8f6389ed31e2dd8041123d0c41e2a11ecba9e79b090167077df6",
+      "size": 2746,
+      "mode": "0644"
+    },
+    {
+      "path": "swarm-signal",
+      "sha256": "7c8a54d015f7dc3e2bee72a9840388f550528dfd88d810bab5a11f960a3b171f",
+      "size": 4128,
+      "mode": "0755"
+    },
+    {
+      "path": "third-party-notices/CARGO-LOCK-LICENSES.json",
+      "sha256": "df621d09a73a6cdffef66d99e3103f6e366742d63308f69d400bde345fe7dfef",
+      "size": 6318,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/base64-0.22.1/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/base64-0.22.1/LICENSE-MIT",
+      "sha256": "0dd882e53de11566d50f8e8e2d5a651bcf3fabee4987d70f306233cf39094ba7",
+      "size": 1076,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/itoa-1.0.19/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "size": 9723,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/itoa-1.0.19/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "size": 1023,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/libc-0.2.192/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "size": 9723,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/libc-0.2.192/LICENSE-MIT",
+      "sha256": "123a331b5dbf04c30097fa43b8f858bc85df671fe776de498d01f3d6b7c1f69e",
+      "size": 1066,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/memchr-2.8.4/COPYING",
+      "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f",
+      "size": 126,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/memchr-2.8.4/LICENSE-MIT",
+      "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f",
+      "size": 1081,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/memchr-2.8.4/UNLICENSE",
+      "sha256": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c",
+      "size": 1211,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/proc-macro2-1.0.113/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "size": 9723,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/proc-macro2-1.0.113/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "size": 1023,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/quote-1.0.47/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "size": 9723,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/quote-1.0.47/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "size": 1023,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/rust-std-1.101.0-x86_64-linux-gnu/COPYRIGHT",
+      "sha256": "172020dbfd5b53a226dfde77616190a48dcff519b0bc0e6deb91a8450782c4af",
+      "size": 1571,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/rust-std-1.101.0-x86_64-linux-gnu/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "size": 9723,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/rust-std-1.101.0-x86_64-linux-gnu/LICENSE-MIT",
+      "sha256": "b71bd43a069ca0641a9ecfe585ca7b3c53b5cc1608f8b68321168698e28b5ea1",
+      "size": 1068,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/ryu-1.0.23/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "size": 9723,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/ryu-1.0.23/LICENSE-BOOST",
+      "sha256": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566",
+      "size": 1338,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/serde-1.0.230/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "size": 9723,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/serde-1.0.230/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "size": 1023,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/serde_core-1.0.230/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "size": 9723,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/serde_core-1.0.230/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "size": 1023,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/serde_derive-1.0.230/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "size": 9723,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/serde_derive-1.0.230/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "size": 1023,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/serde_json-1.0.145/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "size": 9723,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/serde_json-1.0.145/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "size": 1023,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/syn-3.0.12/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "size": 9723,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/syn-3.0.12/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "size": 1023,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/unicode-ident-1.0.27/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "size": 9723,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/unicode-ident-1.0.27/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "size": 1023,
+      "mode": "0644"
+    },
+    {
+      "path": "third-party-notices/unicode-ident-1.0.27/LICENSE-UNICODE",
+      "sha256": "f7db81051789b729fea528a63ec4c938fdcb93d9d61d97dc8cc2e9df6d47f2a1",
+      "size": 1995,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/failure-exchange/README.md",
+      "sha256": "7e1994ac5aec90482fd9a9fb4719affbc0ec67f155bbb3feb980385f268434d5",
+      "size": 5680,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/failure-exchange/benchmark.py",
+      "sha256": "1b2fe2da25baedc9aeb55ed3615fb94f2c5dc55c698c82f7fb42af542cd048cd",
+      "size": 4165,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/failure-exchange/benchmark_priority.py",
+      "sha256": "32bcd9741d7b28d79e24f4a4ab28089d87c85de90dd037cb94a1d00a3aac9c65",
+      "size": 1279,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/failure-exchange/deadline_plan_guard.py",
+      "sha256": "dc9d22fcbf7807f74aa650205329832a088b22be10fb560f7b50c6708ee3f37a",
+      "size": 1814,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/failure-exchange/deadline_scheduler.py",
+      "sha256": "4f76c9ac8504c33ee3629c7fc1ef8d56eb621ea22e8c29e0e4cafb07e810fcc4",
+      "size": 8208,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/failure-exchange/failure.py",
+      "sha256": "e2c9e8c7675315eb32e5ad167dbafda3772cd594ec367bb7437ef5e0e68ea10f",
+      "size": 13989,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/failure-exchange/priority_delivery.py",
+      "sha256": "fdf39dbacd81f76b805246794f568cf33561956387bc6106149ad26f540a3150",
+      "size": 6514,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/failure-exchange/test_deadline_experimental.py",
+      "sha256": "4323fd78d5402b91a547b94565ce3bdfe8af43258500419c3db8f53d70a67b96",
+      "size": 2888,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/failure-exchange/test_deadline_plan_guard.py",
+      "sha256": "de65339d6b993b3eb5f73bb6e813ffad75a83dd345bb51887d19f0f5674a120f",
+      "size": 1338,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/failure-exchange/test_priority_delivery.py",
+      "sha256": "287ea7f77872ca29f3a23f89af959fa126adfd341200a7aa643bafc20759e119",
+      "size": 3174,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/failure-exchange/test_warning_deadline_strategy.py",
+      "sha256": "3deeedcdc3889914140e244fc83b5ac4d886fa6e9ef3c299ac430b5d7426409f",
+      "size": 2894,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/failure-exchange/tests.py",
+      "sha256": "6670466722bd77ed754bfcec5a38b940786f8f65e3934a937a064d3ae49e9c76",
+      "size": 6963,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/failure-exchange/warning_deadline_fast.py",
+      "sha256": "dcc9b4ea56a0fd865cce10539867c9de3d39bbc45d615977a5d1d6e05afbb1bc",
+      "size": 975,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/Cargo.lock",
+      "sha256": "33e9a153bc85edc97f202023e7176171d649622256b8542c5aeaeb1449c69106",
+      "size": 3058,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/Cargo.toml",
+      "sha256": "9f2d474e94f3fd10f930971f18db31bb004e74ba014b20c8ecb6676f5230f7ad",
+      "size": 277,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/README.md",
+      "sha256": "7c05a71b8c0624c44f05bc99ff8f2ae43a9acddf893499c2b517ed79fa745a24",
+      "size": 1577,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/src/auth.rs",
+      "sha256": "daaac0392bf4b4df858038bde385e254b94518f38ab5625b4663d1bf798477be",
+      "size": 11678,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/src/cert_cli.rs",
+      "sha256": "7ae76547804826dc0739d22d618adb2b95e6be5843ce4662cf0bc69cdb79516a",
+      "size": 7253,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/src/certificate.rs",
+      "sha256": "afd51ca4d2e206e3e9f9cf4ed75f5d15e10bb264809c2494dc2c9fea519aa227",
+      "size": 3139,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/src/completion.rs",
+      "sha256": "b284c019b97d3143bf43fff69902aee7f06602e493c6c986cbd2cee70852cf4d",
+      "size": 9555,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/src/db.rs",
+      "sha256": "f7e47427f4d880adc927170af326933d8b817640bd0dda719885131c2d3ae417",
+      "size": 5853,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/src/demo.rs",
+      "sha256": "f6007162e4f492ec4df79e0770b36bdc67c79d124f1f705b7565a7db119af3bd",
+      "size": 3043,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/src/journal.rs",
+      "sha256": "113bb99a9b248fad1a957a0a16a1cd391ee6a85c92a1df413998115a61ec5cef",
+      "size": 22545,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/src/ledger.rs",
+      "sha256": "40d7a0b2f891cdcaffdf22f818a4faf831f6c94d903902f5ce2a36b5d2b808ee",
+      "size": 23452,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/src/main.rs",
+      "sha256": "901af4896a1f66661a510bb1f8fd340a72f6bd9664bba293f8c72deffad62ea5",
+      "size": 3427,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/src/profile.rs",
+      "sha256": "c3a5187b3505124bc0d1007d5a874f74d3aa4f02ca5a01d4f25dbe7f0009c0b4",
+      "size": 1585,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/src/strict_json.rs",
+      "sha256": "0df9db81646d57a10166fe3cdc2e8ec8d7e2efc9d6d9074d47d588020d3fc74f",
+      "size": 2151,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/src/transport.rs",
+      "sha256": "98142046acfb573027117391f460480ac3083563a1c29314e57e8ce63ea2556b",
+      "size": 12305,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/tests/auth_parity.py",
+      "sha256": "c5cd558dd507aecc30f50f9fef1246237792b0e8c3899c8778f2efe3eb5c6809",
+      "size": 3791,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/tests/certificate_cli_parity.py",
+      "sha256": "654256368f82ee446fec0ad8286d2464593d9cba6d3728840bcd6b91cdb65091",
+      "size": 3725,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/tests/certificate_parity.py",
+      "sha256": "e3545a1eb9539cbc72b644a58cc48de0742d599cf9152b658170264953238cda",
+      "size": 3445,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/tests/completion_parity.py",
+      "sha256": "efcd2041c1dd4e1ce2e1c0ef40e2e30b6495ad7a607eb4ec53a275927171e341",
+      "size": 3459,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/tests/demo_parity.py",
+      "sha256": "f1720292ba9aeadf33fd512eca762fe2b0393bd628c6678c457d798c5e517c20",
+      "size": 1142,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/tests/journal_bench.py",
+      "sha256": "e392ea05c38270ac9e5858c31a9fa25a0e00cc1c12bc973cd6f9b63f5ce0ccc6",
+      "size": 4807,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/tests/journal_metadata_adversarial.py",
+      "sha256": "f74320519fe665c0f089290a52340639133b2c581209aa1f31d88a833bac64dd",
+      "size": 3217,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/tests/journal_parity.py",
+      "sha256": "22d762e96be70fd2cf9435288eb9530e183a1c67b2351005874a16c55a304e47",
+      "size": 6323,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/tests/journal_reference_cli.py",
+      "sha256": "2ab8a6d2877f15b85e4a196b9fcbcf241918e638b5e53794af39d2bf052d67e7",
+      "size": 1597,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/tests/journal_schema_adversarial.py",
+      "sha256": "72ab107cea71dafdfd7995f9826889f4a83bfc0b1ec21fcc655b04d8952a86ba",
+      "size": 1664,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/tests/parity.py",
+      "sha256": "92c06e18e7fde0b6241531918d2d772f99ae1a3d2ecb5cb69a3b799d28482077",
+      "size": 7386,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/tests/prepared_ab.py",
+      "sha256": "3f17bf2efb936639628b1d9441d643e4dac92d672447855cb126d1d0f797bed5",
+      "size": 1039,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/tests/public_cli_smoke.py",
+      "sha256": "ab43414525e410c8c20a6a6e034e977a488ce62d42844cfcb01678a7b0adeb70",
+      "size": 5847,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/tests/reference_cli.py",
+      "sha256": "b83e97e76d916c341bdb1afa39fe7a6b66ce4bfa37f8e4786b0efc447afae279",
+      "size": 1275,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/tests/transport_bench.py",
+      "sha256": "5cbf7ece07e835a0f59447d7b3e5100aec6b9778e448e4ed6d447582bf3ca41c",
+      "size": 3676,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/tests/transport_client_parity.py",
+      "sha256": "4168084848f835276bda0240662c80d4367daaba59a760fa3abc3b115f986f96",
+      "size": 3042,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/tests/transport_limits.py",
+      "sha256": "edcc23e69f26be6cd50b78a4fe7ab0b9aa26263b57aaab00cf980a458e2a9f66",
+      "size": 2617,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/tests/transport_lock_deadline.py",
+      "sha256": "1eb6b21d7aedabe66373ec3a3f48e9d903892b59a14f8d1f8b0dd3142a4d890f",
+      "size": 2345,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-ledger-rust/tests/transport_parity.py",
+      "sha256": "6e4bb2a5a52586799067cce32277b34aa9d7e7716d9feeb9d87064ae0b5e9dd3",
+      "size": 3926,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-route/README.md",
+      "sha256": "130e993d6b2b79c1d46800788dd01a861021568b21ff36ff186bb80d3d8c07ed",
+      "size": 2562,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-route/bench_v44_fallback.py",
+      "sha256": "ad06b5349c56d7098dbd26c91975fe90ace9cf0c4804b7ae941288587b77e3b8",
+      "size": 8787,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-route/build.sh",
+      "sha256": "e7659f4bb397e7ce1109a8da31260ad081677cf06cdab7c2aea5ccc00fa1c9d6",
+      "size": 1380,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-route/src/have_cache.rs",
+      "sha256": "632fbc52d7e424f1837575356bae9c9c7cd4f4e3ae81783f31907cc32ade2674",
+      "size": 5446,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-route/src/route.rs",
+      "sha256": "1517de71ba247ab000b8b6dfa92d7c7e3d025eb650e07a2d05dcdd8df9aefcf6",
+      "size": 6053,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-route/src/route_ffi.rs",
+      "sha256": "cae2ef0f9e78e14efd59826eba692499edbd4248d6fffbd6e777bb5acb357f8d",
+      "size": 2883,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-route/tests/cap100_contract.py",
+      "sha256": "3a9902f6c20a675cfcd879f234a1a073b1caf75b8db145c4cc518c2f036df6f2",
+      "size": 5250,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/native-route/tests/opt_in_test.py",
+      "sha256": "cbae735680395a16adfd462559835b206312d22345b3ca4e1479c7ce4b79d0a2",
+      "size": 2002,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/pod-coordinator/README.md",
+      "sha256": "81ac4a7add8dce0d35d69f0edbcf95b5e65164c19ce0449ee5f4679da0e4e718",
+      "size": 5173,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/pod-coordinator/authorized_routes.py",
+      "sha256": "9ac253cf149261a077496e4db7ee65c57eb42620d1ff971287e5368c379e563c",
+      "size": 2395,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/pod-coordinator/benchmark_pods.py",
+      "sha256": "68ba281d18a7691ddc68e11af7546b2e6a6048436e49fd7a60ede00dc6bd615e",
+      "size": 6459,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/pod-coordinator/pod_coordinator.py",
+      "sha256": "8475493f69fe927d0e087aeb060f1bb2b7aaed9b650a8739e557fc92cf168b9c",
+      "size": 10281,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/pod-coordinator/test_authorized_routes.py",
+      "sha256": "f7dbbaeb457eeb04eb0757d6dc3ea0a0ecc671f32e3045ef452c5a4227ddd850",
+      "size": 1809,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/pod-coordinator/test_pod_coordinator.py",
+      "sha256": "9facd6cc459a5b1a5c1ec7c7a560134760aca58e06d81e48b4e392ae73507d86",
+      "size": 6270,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/scale-bench/README.md",
+      "sha256": "645bb9603c3207d45648b1201ee8a16d8190b4600d0ce05f514b71919f4d34ab",
+      "size": 1959,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/scale-bench/evidence/benchmark.py",
+      "sha256": "6928219c1db6cbc8f7fb66d08ac9dbd32ded4aa0bc3d3a1c0c48cb637a955d6e",
+      "size": 14673,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/scale-bench/supervisor/bench_supervisor.py",
+      "sha256": "47d2976d1256c747fc8f3ba217de817bb1188b093e578c9c3f003586d827abe2",
+      "size": 19085,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/scale-bench/supervisor/test_timeout_wrapper.py",
+      "sha256": "6ad109268ff4905702390509e2313a82520cf45d786575489a9909946c2d831c",
+      "size": 5022,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/scale-bench/supervisor/worker.py",
+      "sha256": "8a3ef6db8780af766190ba10fc847d21f759d08d84af3bcf84aa0a17521fcd8d",
+      "size": 684,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/scale-bench/transport/bench_transport.py",
+      "sha256": "b632eaf8b045db66160ad5f8f0a175a85064056b6b15619eb5b558142c80ccb4",
+      "size": 15637,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/swarm-preflight/Cargo.lock",
+      "sha256": "d3868eadcce2dfe6a46d4d80cb6ded6d2d534c71fd706c43ab1d1a64b62ed75a",
+      "size": 159,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/swarm-preflight/Cargo.toml",
+      "sha256": "847203b8e707c46417b451ed4c48095e85199c9bcee8e9a3d838ac7d978073c2",
+      "size": 86,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/swarm-preflight/README.md",
+      "sha256": "8a6a836684a9c81d3ff209f6526e41f67e75dc38dcd41b60c27cc677ce6bf543",
+      "size": 3981,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/swarm-preflight/bridge.py",
+      "sha256": "46e1b161c11427079604d7959d9a416f9c8e3588b6ac12debda1244d1f2bec93",
+      "size": 5921,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/swarm-preflight/integrated-scripts.sha256",
+      "sha256": "28cc9d5b7d5c13e01286dfaad774570d200634f2c505a93c47829a0bc7c7b850",
+      "size": 13120,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/swarm-preflight/native-source.sha256",
+      "sha256": "e9a6fe7f0687442c8fbc2764e1aa9316b42af43c01efd6fdafc5cf1a2a50f452",
+      "size": 321,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/swarm-preflight/src/main.rs",
+      "sha256": "7c5c3fc6621719e97a6ba340e26eef6efaace722f1de87ec76dcf903357d0313",
+      "size": 7567,
+      "mode": "0644"
+    },
+    {
+      "path": "tools/swarm-preflight/tests.py",
+      "sha256": "63e7e78ffb3f2a994c16e9b2663de2ba9f35288c3bf98f08c797d7647ade12b1",
+      "size": 7634,
+      "mode": "0644"
+    }
+  ]
+}
