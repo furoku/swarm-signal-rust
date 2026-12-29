@@ -5,8 +5,8 @@ use std::{
 const BRIDGE: &str = include_str!("../bridge.py");
 const MANIFEST: &str = include_str!("../integrated-scripts.sha256");
 const NATIVE_MANIFEST: &str = include_str!("../native-source.sha256");
-const MANIFEST_SHA256: &str = "e2a5767bf8f714412a0ab57587d69c3d6dae07450f3daf3cc53106d87873619f";
-const SOURCE_COUNT: usize = 63;
+const MANIFEST_SHA256: &str = "606b426253fb7d464d6cc0de9af07c8084d2cdc185b7a7a00dc62d56bab3fca0";
+const SOURCE_COUNT: usize = 149;
 const SELF_TEST_COUNT: u32 = 56;
 fn child(python: &str, root: &str, mode: &str, args: &[&str], timeout: u64) -> Result<(ExitStatus, String), ()> {
     let mut c = Command::new(python)

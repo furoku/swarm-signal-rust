@@ -480,6 +480,12 @@
       "mode": "0644"
     },
     {
+      "path": "skills/swarm-signal/references/resume-lineage-audit.md",
+      "sha256": "f76ae7b399a23416022051785623f51f113981f50e6713ce6270b6d20cf14027",
+      "size": 5334,
+      "mode": "0644"
+    },
+    {
       "path": "skills/swarm-signal/references/selective-sharing.md",
       "sha256": "0382f2a7d1585a7dfdd45fce4a6ab62f841ef6afe84c915e93eb9df09017d962",
       "size": 1813,
@@ -840,6 +846,12 @@
       "mode": "0644"
     },
     {
+      "path": "skills/swarm-signal/scripts/resume_lineage_audit.py",
+      "sha256": "499f6fc6cc809ded3c0f561548e4ff6f3477ffb1703e32a6a1fb872491d319ed",
+      "size": 68407,
+      "mode": "0644"
+    },
+    {
       "path": "skills/swarm-signal/scripts/route_ledger.py",
       "sha256": "008e98006aba709a07329a4bb4661e1575f31c830c8a92434a1caac4d75a2207",
       "size": 12341,
@@ -1092,6 +1104,12 @@
       "mode": "0644"
     },
     {
+      "path": "skills/swarm-signal/scripts/test_fixtures/synthetic_resume_lineage_example.jsonl",
+      "sha256": "085b03298f0953ded0f88ba1c8782d1fc603cb8de9172408726db92400f8136d",
+      "size": 8130,
+      "mode": "0644"
+    },
+    {
       "path": "skills/swarm-signal/scripts/test_focus_estimator.py",
       "sha256": "1e5795cdae863af0d6f897384893f925c1014cf78d89052cdee5151c8f7895ba",
       "size": 3650,
@@ -1245,6 +1263,12 @@
       "path": "skills/swarm-signal/scripts/test_replica_sync_v07.py",
       "sha256": "deb19a1b771bdf83f22aafd685ecd05e1414b5bc13662548cc90530c7879d019",
       "size": 6020,
+      "mode": "0644"
+    },
+    {
+      "path": "skills/swarm-signal/scripts/test_resume_lineage_audit.py",
+      "sha256": "dad71726d1393ba13af20b5877581b1685bc7eb6af391f9a10ebec3084a9a647",
+      "size": 31481,
       "mode": "0644"
     },
     {
@@ -2011,8 +2035,8 @@
     },
     {
       "path": "tools/swarm-preflight/README.md",
-      "sha256": "8a6a836684a9c81d3ff209f6526e41f67e75dc38dcd41b60c27cc677ce6bf543",
-      "size": 3981,
+      "sha256": "64bf2eb8281bb96b2b4867a48db55424a42d19d976fd481c710e92cfa4bfda3f",
+      "size": 3992,
       "mode": "0644"
     },
     {
@@ -2023,8 +2047,8 @@
     },
     {
       "path": "tools/swarm-preflight/integrated-scripts.sha256",
-      "sha256": "28cc9d5b7d5c13e01286dfaad774570d200634f2c505a93c47829a0bc7c7b850",
-      "size": 13120,
+      "sha256": "606b426253fb7d464d6cc0de9af07c8084d2cdc185b7a7a00dc62d56bab3fca0",
+      "size": 13305,
       "mode": "0644"
     },
     {
@@ -2035,14 +2059,14 @@
     },
     {
       "path": "tools/swarm-preflight/src/main.rs",
-      "sha256": "7c5c3fc6621719e97a6ba340e26eef6efaace722f1de87ec76dcf903357d0313",
-      "size": 7567,
+      "sha256": "914c8e1ca9604863faa34cf7545ec3ae32e81a60fddbc11ff4be9db3fb0f6329",
+      "size": 7568,
       "mode": "0644"
     },
     {
       "path": "tools/swarm-preflight/tests.py",
-      "sha256": "63e7e78ffb3f2a994c16e9b2663de2ba9f35288c3bf98f08c797d7647ade12b1",
-      "size": 7634,
+      "sha256": "f1286be1a75f5a11be97ddd684e32d29763bf1384d8bd645f2fbff6b39f1aa85",
+      "size": 7638,
       "mode": "0644"
     }
   ]

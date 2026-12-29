@@ -1,7 +1,7 @@
 # Swarm preflight — current integrated candidate
 
 Source-only, dependency-free Rust wrapper around the pinned, current Python
-candidate. It checks **63 exact Python source files**, including scoped feed,
+candidate. It checks **149 exact top-level Python source files**, including scoped feed,
 public failure-card tests and the optional native adapter. It does not implement
 or substitute the authenticated journal or certification gate.
 

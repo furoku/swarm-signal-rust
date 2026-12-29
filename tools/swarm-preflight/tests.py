@@ -9,7 +9,7 @@ class Tests(unittest.TestCase):
         return json.loads(x.stdout)
     def test_default_unknown_not_zero(self):
         x=self.run_cli();self.assertEqual(x['release'],'exact_scripts_verified')
-        self.assertIsNone(x['unreceived']);self.assertIsNone(x['receipts']);self.assertIsNone(x['authenticated_remote_host']);self.assertIsNone(x['certificate']);self.assertIsNone(x['actual_authenticated_slots']);self.assertEqual(x['source_profile'],'integrated_candidate');self.assertEqual(x['source_files'],63);self.assertFalse(x['native_execution_verified']);self.assertEqual(x['self_test_path'],'python_default_only')
+        self.assertIsNone(x['unreceived']);self.assertIsNone(x['receipts']);self.assertIsNone(x['authenticated_remote_host']);self.assertIsNone(x['certificate']);self.assertIsNone(x['actual_authenticated_slots']);self.assertEqual(x['source_profile'],'integrated_candidate');self.assertEqual(x['source_files'],149);self.assertFalse(x['native_execution_verified']);self.assertEqual(x['self_test_path'],'python_default_only')
     def test_declared_capacity(self):
         x=self.run_cli('--requested','100','--observed-slots','20',rc=1);self.assertEqual(x['capacity'],'declared_insufficient')
         x=self.run_cli('--requested','50','--observed-slots','100');self.assertEqual(x['capacity'],'declared_sufficient');self.assertIsNone(x['authenticated_remote_host'])
@@ -30,18 +30,18 @@ class Tests(unittest.TestCase):
         path.write_text('#!/bin/sh\ncase "$7" in\ncheck) printf "%s\\n" "not_built '+digest+' '+str(count)+'";;\nselftest) printf "%s\\n" "'+str(reported_tests)+'";;\nesac\n')
         path.chmod(0o700);return str(path)
     def test_manifest_hash_and_count_mismatch(self):
-        expected='e2a5767bf8f714412a0ab57587d69c3d6dae07450f3daf3cc53106d87873619f'
+        expected='606b426253fb7d464d6cc0de9af07c8084d2cdc185b7a7a00dc62d56bab3fca0'
         with tempfile.TemporaryDirectory() as t:
-            for digest,count in [('0'*64,63),(expected,62)]:
+            for digest,count in [('0'*64,149),(expected,148)]:
                 fake=self.fake_interpreter(t,digest,count,56)
                 x=self.run_cli('--python',fake,rc=1)
                 self.assertEqual(x['release'],'pinned_manifest_mismatch')
                 self.assertEqual(x['native_route'],'unknown')
     def test_false_self_test_count_blocked(self):
-        expected='e2a5767bf8f714412a0ab57587d69c3d6dae07450f3daf3cc53106d87873619f'
+        expected='606b426253fb7d464d6cc0de9af07c8084d2cdc185b7a7a00dc62d56bab3fca0'
         with tempfile.TemporaryDirectory() as t:
             for count in [1,55,57]:
-                fake=self.fake_interpreter(t,expected,63,count)
+                fake=self.fake_interpreter(t,expected,149,count)
                 x=self.run_cli('--python',fake,'--self-test',rc=1)
                 self.assertEqual(x['release'],'exact_scripts_verified')
                 self.assertEqual(x['self_test'],'blocked');self.assertIsNone(x['self_test_count'])
