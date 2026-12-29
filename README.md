@@ -90,6 +90,8 @@ Example: a browser extension slows down on a large document. One lane investigat
 
 ## Evidence and limitations
 
+**Scope of real-agent testing.** So far, we have tested four real AI agents in our own Codex environment using a separate private development build. We have not verified real-agent runs on other hosts or at larger scales. The public v1.1.0 results below cover Rust engine tests and a synthetic workload simulating 100 actors.
+
 The Linux release entry (same verified native engine as the release-candidate tests) was exercised end-to-end: native client/server with signed events, scoped feed/cursor, durable reopen/audit, exact certificate comparison with the Python oracle, evidence tamper rejection and fail-closed binary checks. The existing Python helper suite passed 557 tests. Native parity and adversarial suites passed on Linux x86_64 with SQLite 3.46.1; Apple Silicon macOS native build, public launcher and all eight grouped end-to-end checks also passed; portable metadata mutation tests passed 8/8 after accounting for SQLite type coercion.
 
 In a separate fixed sequential **synthetic** 100-actor loopback comparison, optional recent-idle mode reduced median authenticated snapshot rebuilds from 8 to 1. The median within-pair read speedup was 1.89× (10/12 pairs), and the total speedup was 1.55×. CPU/RSS and guest scheduling varied. Mixed concurrent throughput and live 100/1,000 AI agents were not established. The optional mode is not the default.

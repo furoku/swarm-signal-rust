@@ -43,8 +43,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "df341273cc5ecdc4f7efc34ea096b48ec1985b89cface914ea281ded4708a413",
-      "size": 7508,
+      "sha256": "320730a995848f17c4339eeec61da391a7690996b0d41d7de883c2c404d450f0",
+      "size": 7835,
       "mode": "0644"
     },
     {
@@ -133,8 +133,8 @@
     },
     {
       "path": "docs/ja/README.md",
-      "sha256": "02bfc8f5f6445026d934ae7fc1eaac5c08c5616f0785826a0988a28959659f06",
-      "size": 6004,
+      "sha256": "af68b32565332545947360a3a32783f43b49491f4e7250ce3682b688040ce564",
+      "size": 6404,
       "mode": "0644"
     },
     {
@@ -145,8 +145,8 @@
     },
     {
       "path": "docs/ko/README.md",
-      "sha256": "badc9eb257bd1331b4e92dd8664f6c5769efb9485b43c2f8b098a6aa0b3e07f1",
-      "size": 5378,
+      "sha256": "db0a851ea9a9e06a003eaeee45374762b1228cb69c14cdd0e0c512e5f2fd0b99",
+      "size": 5848,
       "mode": "0644"
     },
     {
@@ -175,8 +175,8 @@
     },
     {
       "path": "docs/zh-CN/README.md",
-      "sha256": "178abe50198e7ba6e0ed02b78eca6a870d110995b2ce8141cde2bbe9154ad05c",
-      "size": 4517,
+      "sha256": "292d3037daf9c853d98f163170a6b9c9a58fcb6a9b3bffa15efb47300ecfaa75",
+      "size": 4876,
       "mode": "0644"
     },
     {
@@ -187,8 +187,8 @@
     },
     {
       "path": "docs/zh-TW/README.md",
-      "sha256": "12c6c99c3b75a8a1c6dd896b40105c6969d7fdd69866d9ccbaa199018b12e34d",
-      "size": 4770,
+      "sha256": "96ba21fa8f6edc52e2f21d7f212769ee6ba46064af1c777bd370be34c5271516",
+      "size": 5138,
       "mode": "0644"
     },
     {
