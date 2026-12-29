@@ -1698,6 +1698,12 @@
       "mode": "0644"
     },
     {
+      "path": "tools/gemini-web/task_handoff_guard.py",
+      "sha256": "a8bf04178279e6436ec4a6dd1f75bfa1a456d707bf2d4fbf99b5aa7a937c3d15",
+      "size": 11015,
+      "mode": "0644"
+    },
+    {
       "path": "tools/native-ledger-rust/Cargo.lock",
       "sha256": "33e9a153bc85edc97f202023e7176171d649622256b8542c5aeaeb1449c69106",
       "size": 3058,
