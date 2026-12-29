@@ -1,23 +1,23 @@
 {
-  "product_version": "1.1.0",
+  "product_version": "1.1.1",
   "status": "PUBLIC_RELEASE_ARTIFACT",
   "native_engine": {
     "name": "swarm-native-ledger-research",
     "version": "0.1.0",
     "default_interface": "./swarm-signal"
   },
-  "previous_product_version": "1.0.0",
+  "previous_product_version": "1.1.0",
   "license": "MIT (owner-created material); see THIRD-PARTY-NOTICES.md",
   "public_release": true,
   "deployed": false,
   "default_native_dispatch": "fifo",
   "optional_research_dispatch": "SWARM_RESEARCH_IDLE=recent",
   "verified_platforms": [
-    "Linux x86_64 native CLI, core and legacy regression",
-    "Apple Silicon macOS arm64 native build, public CLI and core"
+    "Linux x86_64 native build, bundled CLI and Python regression"
   ],
-  "mac_arm64": "Native build and actual public launcher doctor/demo/version, 8 grouped end-to-end checks and 8 portable metadata cases PASS; performance unmeasured.",
+  "mac_arm64": "v1.1.1 cargo check only on Linux targeting aarch64-apple-darwin. The v1.1.0 Apple Silicon native tests are historical.",
   "host_agent_execution": "not supplied; existing authorized host only",
   "publication_note": "This identifies the approved public release version. Actual repository visibility or deployment is not asserted by this file.",
-  "distribution_manifest_version": "10.1.0"
+  "distribution_manifest_version": "10.1.1",
+  "auxiliary_preflight": "LOCAL_DIAGNOSIS_ONLY"
 }

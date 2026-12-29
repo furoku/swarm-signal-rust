@@ -1,4 +1,6 @@
-# Rust-first 技术指南（简体中文） · v1.1.0
+# Rust-first 技术指南（简体中文） · v1.1.1
+
+Linux x86_64 上的 571 项 Python 测试全部通过。Apple Silicon 仅进行了跨目标检查。下文中的 Mac 真机结果来自 v1.1.0。 `LOCAL_DIAGNOSIS_ONLY`
 
 [README](README.md) · [原生 CLI 详细规范](../technical/RUST-FIRST.md) · [测试证据](../RELEASE-EVIDENCE.md)
 

@@ -1,4 +1,6 @@
-# Rust-first 技術ガイド（日本語） · v1.1.0
+# Rust-first 技術ガイド（日本語） · v1.1.1
+
+Linux x86_64でPython試験571件に合格しました。Apple Silicon向けはクロスチェックのみです。以下のMac実機の結果はv1.1.0の記録です。 `LOCAL_DIAGNOSIS_ONLY`
 
 [README](README.md) · [原生CLI全仕様（英語）](../technical/RUST-FIRST.md) · [開発・検証根拠](../RELEASE-EVIDENCE.md)
 

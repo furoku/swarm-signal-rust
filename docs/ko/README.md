@@ -1,4 +1,4 @@
-# Swarm Signal — Rust-first v1.1.0 (한국어)
+# Swarm Signal — Rust-first v1.1.1 (한국어)
 
 **AI가 서로 다른 경로를 탐색하고, 유용한 실패가 성공에 기여하게 합니다.**
 
@@ -7,6 +7,8 @@
 ![독립 탐색, 선택적 증거 공유, 독립 검증](../../assets/swarm-overview-ko.svg)
 
 [상세 흐름도](../../assets/runtime-flow-ko.svg) · [한국어 기술 문서](TECHNICAL.md)
+
+**v1.1.1**　AGY는 재개 이력과 신고된 예산을 읽기 전용으로 검사하는 도구를, Gemini Web은 모호한 인계 입력을 거부하는 도구를 추가했습니다. Youray가 두 기여를 통합하고 검증했습니다. Linux x86_64에서 Python 테스트 571개를 통과했습니다. Apple Silicon은 크로스 타깃 검사만 수행했습니다. 아래 Mac 실기 테스트 결과는 v1.1.0의 기록입니다. `LOCAL_DIAGNOSIS_ONLY`
 
 ## 바로 실행해 보기
 

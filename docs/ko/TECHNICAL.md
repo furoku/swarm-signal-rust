@@ -1,4 +1,6 @@
-# Rust-first 기술 가이드 (한국어) · v1.1.0
+# Rust-first 기술 가이드 (한국어) · v1.1.1
+
+Linux x86_64에서 Python 테스트 571개를 통과했습니다. Apple Silicon은 크로스 타깃 검사만 수행했습니다. 아래 Mac 실기 테스트 결과는 v1.1.0의 기록입니다. `LOCAL_DIAGNOSIS_ONLY`
 
 [README](README.md) · [전체 CLI 명세](../technical/RUST-FIRST.md) · [검증 근거](../RELEASE-EVIDENCE.md)
 

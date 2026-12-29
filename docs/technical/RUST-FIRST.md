@@ -1,4 +1,6 @@
-# Rust-first v1.1.0 technical and installation guide
+# Rust-first v1.1.1 technical and installation guide
+
+On Linux x86_64, 571 Python tests passed. Apple Silicon received a cross-target check only. Native Mac results below are from v1.1.0. `LOCAL_DIAGNOSIS_ONLY`
 
 [English README](../../README.md) · [日本語](../ja/TECHNICAL.md) · [한국어](../ko/TECHNICAL.md) · [简体中文](../zh-CN/TECHNICAL.md) · [繁體中文](../zh-TW/TECHNICAL.md)
 
@@ -33,7 +35,7 @@ Requirements: existing Rust/Cargo (tested 1.101.0), Linux SQLite/OpenSSL develop
 ./swarm-signal demo --lanes 4
 ```
 
-Cargo builds the lockfile-pinned native crate. Set `SWARM_SIGNAL_LOCAL_BUILD=1` to prefer the locally compiled executable when both it and a bundled Linux binary exist. The locally built file is trusted local compilation output, not independently signed. The launcher reports the v1.1.0 product version, real backend and origin. The unchanged internal native engine identifies itself as swarm-native-ledger-research 0.1.0; its historical direct-binary version label is not the product version. Use the root launcher for the public version and validated identity. It fails closed instead of silently falling back to Python. No supported Windows or Intel Mac binary is established.
+Cargo builds the lockfile-pinned native crate. Set `SWARM_SIGNAL_LOCAL_BUILD=1` to prefer the locally compiled executable when both it and a bundled Linux binary exist. The locally built file is trusted local compilation output, not independently signed. The launcher reports the v1.1.1 product version, real backend and origin. The unchanged internal native engine identifies itself as swarm-native-ledger-research 0.1.0; its historical direct-binary version label is not the product version. Use the root launcher for the public version and validated identity. It fails closed instead of silently falling back to Python. No supported Windows or Intel Mac binary is established.
 
 ## 3. CLI reference
 

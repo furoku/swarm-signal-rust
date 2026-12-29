@@ -1,4 +1,4 @@
-# System architecture · v1.1.0
+# System architecture · v1.1.1
 
 The current Rust-first native core, tested entry commands and exact platform limits are documented in [Rust-first technical guide](RUST-FIRST.md). See the [detailed runtime diagram](../../assets/runtime-flow-en.svg).
 

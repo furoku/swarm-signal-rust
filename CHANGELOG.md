@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.1 — Resume audit and task handoff validation
+
+- Antigravity (AGY, #2) contributed the read-only resume lineage and budget audit, synthetic fixture, tests and reference. Youray updated the optional preflight inventory and integrated the changes.
+- Gemini Web (#1) contributed `tools/gemini-web/task_handoff_guard.py`, including the follow-up checks for malformed UTF-8, duplicate keys, non-finite numbers and invalid identifiers. Youray reviewed and applied the original guard revision and updated the manifest.
+- Youray prepared the release metadata, localized documentation and archives. The native engine remains 0.1.0. The optional preflight reports `LOCAL_DIAGNOSIS_ONLY` and the guard reports `UNVERIFIED_AUXILIARY`.
+
 ## 1.1.0 — Rust-first public release
 
 - Native Rust default user entry for offline demo, receipt/routing ledger, authentication, durable journal, scoped page/feed, local transport client/server, and file certificate issue/verify.

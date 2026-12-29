@@ -1,4 +1,4 @@
-# AI integration with Rust-first · v1.1.0
+# AI integration with Rust-first · v1.1.1
 
 Start with the [native CLI guide](RUST-FIRST.md). Use the actual authorized host and skill; no new LLM runner, account or permission is supplied. Run `./swarm-signal doctor` and `./swarm-signal demo --lanes 4` before selecting the native engine. For native local communication run `./swarm-signal serve` and `client`; for authenticated completion use `./swarm-signal verify`. Existing Python tools are explicit compatibility paths only. The detailed host workflow and Python examples below are historical compatibility/reference examples, not an automatic fallback or current native installation step. Historical package-builder instructions refer to earlier private artifacts and are not shipped here.
 

@@ -8,7 +8,7 @@ BASE_SHA=3f1a829899dd2b78b08d4a23fa0246aeaedc5a15974787dacaa53a4dd7a57498
 local_build="$CRATE/target/release/swarm-native-ledger-research"
 usage() {
   cat <<'EOF'
-Swarm Signal — Rust-first v1.1.0
+Swarm Signal — Rust-first v1.1.1
   ./swarm-signal doctor
   ./swarm-signal demo --lanes N
   ./swarm-signal ledger DB_PATH                # JSON-lines stdin/stdout
@@ -52,7 +52,7 @@ case "$cmd" in
     command -v cargo >/dev/null 2>&1 || { printf '%s\n' 'Cargo/Rust not available. Install an authorized compiler and required system development libraries first.' >&2; exit 2; }
     cargo build --release --locked --manifest-path "$CRATE/Cargo.toml"
     engine=$("$local_build" --version)
-    case "$engine" in "swarm-native-ledger-research 0.1.0"*) printf '%s\n' 'Swarm Signal Rust-first 1.1.0' 'engine=0.1.0 backend=rust origin=locally-built-source' ;; *) printf '%s\n' 'Unexpected native engine identity' >&2; exit 3 ;; esac
+    case "$engine" in "swarm-native-ledger-research 0.1.0"*) printf '%s\n' 'Swarm Signal Rust-first 1.1.1' 'engine=0.1.0 backend=rust origin=locally-built-source' ;; *) printf '%s\n' 'Unexpected native engine identity' >&2; exit 3 ;; esac
     exit 0 ;;
   legacy)
     shift
@@ -67,7 +67,7 @@ case "$cmd" in
     exit 0 ;;
   --version)
     resolve_native; engine=$("$NATIVE" --version)
-    case "$engine" in "swarm-native-ledger-research 0.1.0"*) printf '%s\n' 'Swarm Signal Rust-first 1.1.0' 'engine=0.1.0 backend=rust' ;; *) printf '%s\n' 'Unexpected native engine identity' >&2; exit 3 ;; esac; exit 0 ;;
+    case "$engine" in "swarm-native-ledger-research 0.1.0"*) printf '%s\n' 'Swarm Signal Rust-first 1.1.1' 'engine=0.1.0 backend=rust' ;; *) printf '%s\n' 'Unexpected native engine identity' >&2; exit 3 ;; esac; exit 0 ;;
   ledger)
     shift; [ "$#" -eq 1 ] || { usage >&2; exit 2; }; resolve_native; exec "$NATIVE" "$1" ;;
   demo|serve|client|issue|verify)

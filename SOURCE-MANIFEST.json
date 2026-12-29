@@ -1,13 +1,13 @@
 {
   "format": 1,
   "product": "Swarm Signal",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "license": "MIT (owner-created software and documentation; third-party notices separate)",
   "scope": "Clean source snapshot: no repository history, binaries, runtime databases, real keys, private logs or internal project evidence.",
   "entries": [
     {
       "path": ".codex-plugin/plugin.json",
-      "sha256": "6348dbd2412fc8242179e44b57577478e3cc11d2b31ae5873f3b4f2d92a75c82",
+      "sha256": "769f0d41993abcc2c64d45e75bf72f01bb0d30a5cd517f0347a3f6e9f41555bd",
       "size": 1074,
       "mode": "0644"
     },
@@ -25,8 +25,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "af3d2a31ff82f338c581fc4f7d940b12486b90dcc2b46edbdc7e33cc3c4af3a8",
-      "size": 1258,
+      "sha256": "de2d0e8de85ea07001ba3c453232546315c37d8f98ec7be0b857f9fbcd3312de",
+      "size": 1990,
       "mode": "0644"
     },
     {
@@ -37,14 +37,14 @@
     },
     {
       "path": "PRODUCT-VERSION.json",
-      "sha256": "1a38512c52c68e07293372f62a5d3d8bc94dd86c8da47779248c39a4776a2b7f",
-      "size": 1058,
+      "sha256": "265c5bcea57444185a73cdfaf591f50fa0266d0c71399e1956404d725cb4dcbd",
+      "size": 1019,
       "mode": "0644"
     },
     {
       "path": "README.md",
-      "sha256": "320730a995848f17c4339eeec61da391a7690996b0d41d7de883c2c404d450f0",
-      "size": 7835,
+      "sha256": "5d265fa072fe106b5b6a3376c77d90fec7b08c3d82ad87ab78974e40dc689abd",
+      "size": 8171,
       "mode": "0644"
     },
     {
@@ -55,61 +55,61 @@
     },
     {
       "path": "assets/runtime-flow-en.svg",
-      "sha256": "533440197fe3c8c4c6927e8f0e42e613aa75d546c19871b1b3605f67be1ee245",
+      "sha256": "ef4cc41b1655bf3868f89dd7e6648b3f9caffada1502942869bd2d8b70ab8f38",
       "size": 4397,
       "mode": "0644"
     },
     {
       "path": "assets/runtime-flow-ja.svg",
-      "sha256": "552c0867b05dfdd709d5297c5e3e8cfc310248550badc8b2fab49353a825c0a8",
+      "sha256": "5f0aff2437e8a9e75d714f2802849fed04d13b5af1c5d53bc651d023238de695",
       "size": 4475,
       "mode": "0644"
     },
     {
       "path": "assets/runtime-flow-ko.svg",
-      "sha256": "0691e5c0f71cf22b15338a0e54bee5dc658bacd2f1bc4d04e151821bd0015bfb",
+      "sha256": "e13c488f51626e9faa1e36aada55b8e18c29a878d4512c2f1589ca30dba4d5ce",
       "size": 4449,
       "mode": "0644"
     },
     {
       "path": "assets/runtime-flow-zh-CN.svg",
-      "sha256": "792f742d9b31f86dde8b51d863aaf7b4b33617d775aac52a6994a36f910b0648",
+      "sha256": "e0548cc2f1495d49b6e3112e4c06bf479d9a6724d4dca9b622566ba1312e55c3",
       "size": 4377,
       "mode": "0644"
     },
     {
       "path": "assets/runtime-flow-zh-TW.svg",
-      "sha256": "0dcb08ecd8501d524fc4658edb598c7c71e2d06a86513248b1faa387983a810e",
+      "sha256": "f98d8ad4211c6e84573f53572313eea3e3a81ee1baa66666e29c1d866bec6257",
       "size": 4398,
       "mode": "0644"
     },
     {
       "path": "assets/swarm-overview-en.svg",
-      "sha256": "1d2b50712d359f7071bb6a9bc772603c9267330ff4fe7332d731f8a370c130f5",
+      "sha256": "d6f4c276d62f6539def1b01e7dacc8f6c45506233471391b2df1a87b3dcbf876",
       "size": 4809,
       "mode": "0644"
     },
     {
       "path": "assets/swarm-overview-ja.svg",
-      "sha256": "1d5011a70a1ab49f6eb15f862cdd1c3961928862d123c4900191d744a2785cfc",
+      "sha256": "51261538df48efa4a8dd6b87ab5dc5ff2d463f897bc38652f7f4ff5f16af5be3",
       "size": 5031,
       "mode": "0644"
     },
     {
       "path": "assets/swarm-overview-ko.svg",
-      "sha256": "305f662f18fe1c4377a8e37ec6889aa0fb79a710f11396cbfa71848167bc74c0",
+      "sha256": "4c028c08f321619bedeb8b17d01c4cb322ce784b24fe5dbf31f7ed360df16c87",
       "size": 5088,
       "mode": "0644"
     },
     {
       "path": "assets/swarm-overview-zh-CN.svg",
-      "sha256": "c739a6b171967d5225c3dcf639ce9e421e145511b5c9c051691f3a5deaaff0aa",
+      "sha256": "29a6ca00b8428d4fa451ded6ef4f80963696b1036edd2d2ea8f0a17d9e9d2df6",
       "size": 4902,
       "mode": "0644"
     },
     {
       "path": "assets/swarm-overview-zh-TW.svg",
-      "sha256": "821a97bf2dd45f8a3e6782fbbd972e57b866e3a440454735019af830f07a36cc",
+      "sha256": "7fe2a205a8cba0079f93b21de15cfadbec4748f773a730bc051fc5d2b92e30fa",
       "size": 4917,
       "mode": "0644"
     },
@@ -121,8 +121,8 @@
     },
     {
       "path": "docs/RELEASE-EVIDENCE.md",
-      "sha256": "e5082f840c0e7f6762e32fa257114c6d87504c0a6d89641d8ecfa73d1649c268",
-      "size": 4991,
+      "sha256": "f003553aabf6454c78dc5c62c5f492a35a3711d37c3691a629b1d2de46c597ae",
+      "size": 7125,
       "mode": "0644"
     },
     {
@@ -133,73 +133,73 @@
     },
     {
       "path": "docs/ja/README.md",
-      "sha256": "af68b32565332545947360a3a32783f43b49491f4e7250ce3682b688040ce564",
-      "size": 6404,
+      "sha256": "4116d60c271c0433b9b8751af6955538c7dd3d11a76e9ed5ca15f7ec0b37c6f7",
+      "size": 6820,
       "mode": "0644"
     },
     {
       "path": "docs/ja/TECHNICAL.md",
-      "sha256": "c6dbb748b79e7ecd7aaef1c533e5342a37ed73a24ef58ced35ac07826d85283d",
-      "size": 70660,
+      "sha256": "8fe6481eec7eaa7773f9401ac55e18e1a7677e94cc8b795b3975be853c1219b4",
+      "size": 70854,
       "mode": "0644"
     },
     {
       "path": "docs/ko/README.md",
-      "sha256": "db0a851ea9a9e06a003eaeee45374762b1228cb69c14cdd0e0c512e5f2fd0b99",
-      "size": 5848,
+      "sha256": "c097dc32b1add1ef5a8f3353ca44182f87973ecf9f9c7dc1ab40b9ddf9955370",
+      "size": 6309,
       "mode": "0644"
     },
     {
       "path": "docs/ko/TECHNICAL.md",
-      "sha256": "3dc182134a335d1dc376d63598a4927e177b034dc8d9756b38ec78dd4fbf649d",
-      "size": 67964,
+      "sha256": "b14e531ecff81479b075287f1637e5a845e9b81e8a1b38800ca738172ccc5c0a",
+      "size": 68183,
       "mode": "0644"
     },
     {
       "path": "docs/technical/AI-INTEGRATION.md",
-      "sha256": "1b9be1bef506ebc3e4642ca1a89349d65a415ce344467be6bf6297db6396ced0",
+      "sha256": "78beb7d8750b69063d0ac290ef83c6ff6128e057508be8d3e120375359171ca7",
       "size": 31849,
       "mode": "0644"
     },
     {
       "path": "docs/technical/RUST-FIRST.md",
-      "sha256": "d1c97ddead1abfc05d975079600e1a0bb2a1a5778b3076bd035ffd198f4bb5dd",
-      "size": 10403,
+      "sha256": "611d32dd2bcf1bf6cb33c85a5c288a15c7873303b91b0069c76571740a3bca0f",
+      "size": 10561,
       "mode": "0644"
     },
     {
       "path": "docs/technical/architecture.md",
-      "sha256": "ef46a6a9c1421888dfc73c689ebc35f8ac180854848e90c92a5f4aff2b966248",
+      "sha256": "689bca4e760280d06ac7f3358867f53ef3678084519c4ca63f4ae6d4c9a5ebbd",
       "size": 30601,
       "mode": "0644"
     },
     {
       "path": "docs/zh-CN/README.md",
-      "sha256": "292d3037daf9c853d98f163170a6b9c9a58fcb6a9b3bffa15efb47300ecfaa75",
-      "size": 4876,
+      "sha256": "d82a96a49a6b36728aab5f28a150517be09abf11c338a4307b3c2cc7f797a4ff",
+      "size": 5220,
       "mode": "0644"
     },
     {
       "path": "docs/zh-CN/TECHNICAL.md",
-      "sha256": "7a1811a416e0a90049061135215ca2d0878ef07aa91283ab437e2115c15e6969",
-      "size": 58138,
+      "sha256": "105723b3d2a11ecf52e3421b54ac0373dace3392bc751dcb3b68acd9a818f300",
+      "size": 58308,
       "mode": "0644"
     },
     {
       "path": "docs/zh-TW/README.md",
-      "sha256": "96ba21fa8f6edc52e2f21d7f212769ee6ba46064af1c777bd370be34c5271516",
-      "size": 5138,
+      "sha256": "3915d5298a2c57c3a08ef3570a68592e34f82ed19195814cd1de5974e646dd2d",
+      "size": 5482,
       "mode": "0644"
     },
     {
       "path": "docs/zh-TW/TECHNICAL.md",
-      "sha256": "65c08f8c5ec875f654fdcf2d98a38893ec26383f3a136201de4636bfe4be9708",
-      "size": 46006,
+      "sha256": "1c972f8c2f9f7722f3e7f25a607c12ce080701f0df69590daa11efb9de76269b",
+      "size": 46170,
       "mode": "0644"
     },
     {
       "path": "plugin.json",
-      "sha256": "85faf4692d71ca5b739f98cede49f6a748fced8105a1a4a5b99743fd9fcff60a",
+      "sha256": "fb5be36e5bc6359935ba2ed6b9675873faf57a7421a9346bf3076024a3feb562",
       "size": 1199,
       "mode": "0644"
     },
@@ -1423,7 +1423,7 @@
     },
     {
       "path": "swarm-signal",
-      "sha256": "7c8a54d015f7dc3e2bee72a9840388f550528dfd88d810bab5a11f960a3b171f",
+      "sha256": "28633be27f2364914e5cd97e954850fab7fce496ffdb70c6be0b054df3b98227",
       "size": 4128,
       "mode": "0755"
     },
@@ -1717,7 +1717,7 @@
     },
     {
       "path": "tools/native-ledger-rust/README.md",
-      "sha256": "7c05a71b8c0624c44f05bc99ff8f2ae43a9acddf893499c2b517ed79fa745a24",
+      "sha256": "9cadefeb3ae7a99dc2a0e6b00fd4acd2103be75c980464947c88d66bcbb0b17b",
       "size": 1577,
       "mode": "0644"
     },

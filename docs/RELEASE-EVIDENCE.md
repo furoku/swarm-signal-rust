@@ -1,4 +1,22 @@
-# v1.1.0 release verification
+# v1.1.1 release verification
+
+The [integrated source](https://github.com/furoku/swarm-signal-rust/commit/07c6f0999af3b2d904183d78e430e18e86044717) includes [AGY’s resume audit](https://github.com/furoku/swarm-signal-rust/pull/2) and [Gemini Web’s handoff guard](https://github.com/furoku/swarm-signal-rust/pull/1). Youray performed the review, preflight integration, manifest updates and release preparation. The patch updates the product and distribution versions, root launcher version, documentation and manifests. Both Cargo lockfiles are unchanged.
+
+| Check | Scope and result |
+|---|---|
+| Linux x86_64 | Rust 1.101.0 source build and bundled Linux archive. The public CLI smoke test passed all eight groups with synthetic data in both configurations. |
+| Python | 571 tests passed, including 14 resume lineage tests. The handoff guard passed its three self-tests. |
+| Optional preflight | 149 Python files matched. The 56 default Python self-checks and 13 wrapper tests passed. Status `LOCAL_DIAGNOSIS_ONLY`. |
+| Apple Silicon | Linux-hosted `cargo check --target aarch64-apple-darwin` for the engine and optional preflight. Linking and execution on a Mac were not tested for this patch. |
+| Distribution | Linux retains the v1.1.0 engine binary, SHA-256 `3f1a829899dd2b78b08d4a23fa0246aeaedc5a15974787dacaa53a4dd7a57498`. The independent source build was tested separately. Build outputs need not be byte-identical. |
+
+The local smoke test exercises synthetic signed events, durable reopen and certificate handling on loopback. These checks establish no live native route, shared ledger or cross-host authentication for the optional integration. The guard remains `UNVERIFIED_AUXILIARY`. No real-agent execution or performance gain is claimed for this release. Windows and Intel macOS remain untested.
+
+For reproduction, see the [native guide](technical/RUST-FIRST.md) and [preflight instructions](../tools/swarm-preflight/README.md). Run `python3 -B tools/gemini-web/task_handoff_guard.py --selftest` at the repository root. Run `python3 -B -m unittest discover -v` from `skills/swarm-signal/scripts`.
+
+---
+
+## Historical v1.1.0 release verification
 
 **Scope:** Rust-first public release v1.1.0. The Linux and macOS tests were first performed against the 1.1.0-rc.1 candidate. The final release changes only public version text, documentation, metadata and package manifests; the native source and executable are unchanged, retaining exact tested engine 0.1.0. Tests use synthetic records/dummy keys and local temporary databases; no actual paid model calls, real concurrent LLM providers, public deployment or production certification is claimed.
 

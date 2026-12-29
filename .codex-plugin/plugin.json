@@ -11,7 +11,7 @@
     "shortDescription": "分散AIの観測・競争・収束"
   },
   "name": "swarm-signal",
-  "version": "10.1.0",
+  "version": "10.1.1",
   "description": "Design, plan and evaluate independent AI swarms with a shared real-time event layer, evidence-based selection, resource bounds and stop conditions.",
   "author": {
     "name": "Swarm Signal"

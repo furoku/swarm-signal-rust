@@ -1,4 +1,4 @@
-# Swarm Signal — Rust-first v1.1.0（日本語）
+# Swarm Signal — Rust-first v1.1.1（日本語）
 
 **AIごとに異なる方法を探索し、役に立つ失敗を成果につなげる。**
 
@@ -7,6 +7,8 @@
 ![独立探索・失敗の選択共有・独立検証](../../assets/swarm-overview-ja.svg)
 
 [詳しい仕組みの図解](../../assets/runtime-flow-ja.svg) · [日本語技術資料](TECHNICAL.md)
+
+**v1.1.1**　AGYが再開履歴と申告予算の読み取り専用監査を、Gemini Webが曖昧な引き継ぎ入力を拒否する検査ツールを追加しました。Yourayが両方を統合・検証しました。 Linux x86_64でPython試験571件に合格しました。Apple Silicon向けはクロスチェックのみです。以下のMac実機の結果はv1.1.0の記録です。 `LOCAL_DIAGNOSIS_ONLY`
 
 ## まず使ってみる
 

@@ -1,4 +1,4 @@
-# Swarm Signal — Rust-first v1.1.0（简体中文）
+# Swarm Signal — Rust-first v1.1.1（简体中文）
 
 **让 AI 探索不同路径，让有价值的失败促进成功。**
 
@@ -7,6 +7,8 @@
 ![独立探索、选择性证据共享与独立验证](../../assets/swarm-overview-zh-CN.svg)
 
 [详细工作流程图](../../assets/runtime-flow-zh-CN.svg) · [简体中文技术指南](TECHNICAL.md)
+
+**v1.1.1**　AGY 增加了对恢复历史和申报预算的只读审查工具。Gemini Web 增加了拒绝歧义输入的交接检查工具。Youray 负责集成和验证。 Linux x86_64 上的 571 项 Python 测试全部通过。Apple Silicon 仅进行了跨目标检查。下文中的 Mac 真机结果来自 v1.1.0。 `LOCAL_DIAGNOSIS_ONLY`
 
 ## 立即试用
 

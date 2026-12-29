@@ -1,4 +1,4 @@
-# Swarm Signal — Rust-first v1.1.0
+# Swarm Signal — Rust-first v1.1.1
 
 **Let AIs explore different paths. Make every useful failure count.**
 
@@ -7,6 +7,8 @@
 ![Independent exploration, selective evidence sharing, independent verification and a usable result](assets/swarm-overview-en.svg)
 
 [Detailed workflow diagram](assets/runtime-flow-en.svg) · [Technical guide](docs/technical/RUST-FIRST.md) · [AI integration](docs/technical/AI-INTEGRATION.md)
+
+**v1.1.1**　AGY added a read-only audit of resume history and reported budgets. Gemini Web added a handoff guard that rejects ambiguous inputs. Youray integrated and tested both contributions. On Linux x86_64, 571 Python tests passed. Apple Silicon received a cross-target check only. Native Mac results below are from v1.1.0. `LOCAL_DIAGNOSIS_ONLY`
 
 ## Try it now
 
@@ -63,7 +65,7 @@ Do not fake real agents, verified delivery, certification or deployment.
 
 No new agent execution permissions or model API service are supplied. A host has to support and authorize real agent execution. Use permissions and actual budget as fixed gates.
 
-## What changes in v1.1.0 compared with previous releases?
+## Rust-first changes introduced in v1.1.0
 
 | | Previous Python-centered product | Rust-first v1.1.0 |
 |---|---|---|
