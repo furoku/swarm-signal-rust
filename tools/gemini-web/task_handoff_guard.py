@@ -1,8 +1,47 @@
 #!/usr/bin/env python3
 """Gemini Web Task handoff guard for Swarm Signal (stdlib-only, UNVERIFIED auxiliary)."""
-import hashlib, json, pathlib, re, sys
+import hashlib, json, math, pathlib, re, sys
 HEX64 = re.compile(r"\A[0-9a-f]{64}\Z")
-LEAK_RE = re.compile(r"(?i)(api[_-]?key|secret|password|token\s*[:=]|bearer\s+\S+|private\s+key|traceback)")
+INVALID_ID = "<invalid>"
+ID_SECRET_RE = re.compile(
+    r"(?i)(secret|passw(?:ord|d)|passphrase|credential|bearer(?:$|[^a-z0-9])|basic\s+[a-z0-9+/=]{8,}"
+    r"|(?:synthetic|secret|api|private|access|auth|client|signing|verifier|actor|operator|master|hmac)[\s_-]?key"
+    r"|token(?![\s_-]?(?:count|budget|limit|usage|izer|ized|ize)s?(?:$|[^a-z0-9]))|(?:key|pwd|auth(?:orization)?|cookie|session)\s*[:=]"
+    r"|(?-i:gh[pousr]_[A-Za-z0-9_]{16,}|github_pat_[A-Za-z0-9_]{16,}|sk-[A-Za-z0-9_-]{16,}|(?:AKIA|ASIA)[0-9A-Z]{16}"
+    r"|AIza[0-9A-Za-z_-]{20,}|xox[baprs]-[0-9A-Za-z-]{10,}|eyJ[A-Za-z0-9_-]{8,}\.eyJ[A-Za-z0-9_-]{8,})"
+    r"|begin\s+[a-z0-9\s]*key|://[^/\s:@]+:[^/\s@]+@|秘密鍵|シークレット|パスワード|apiキー)"
+)
+LEAK_RE = re.compile(
+    r"(?i)(api[_-]?key|secret|passw(?:ord|d)|passphrase|credential|token\s*[:=]"
+    r"|(?:synthetic|secret|api|auth|access|refresh|bearer|session|id|csrf|oauth|pat|client|private)[\s_-]?token"
+    r"|bearer\s+\S+|(?:private|access|auth|signing|verifier|actor|operator|hmac)[\s_-]?key|traceback"
+    r"|(?-i:gh[pousr]_[A-Za-z0-9_]{16,}|github_pat_[A-Za-z0-9_]{16,}|sk-[A-Za-z0-9_-]{16,}|(?:AKIA|ASIA)[0-9A-Z]{16}"
+    r"|AIza[0-9A-Za-z_-]{20,}|xox[baprs]-[0-9A-Za-z-]{10,}|eyJ[A-Za-z0-9_-]{8,}\.eyJ[A-Za-z0-9_-]{8,})"
+    r"|begin\s+[a-z0-9\s]*key|://[^/\s:@]+:[^/\s@]+@|秘密鍵|シークレット|パスワード|apiキー)"
+)
+
+def _valid_id(v: object) -> bool:
+    return isinstance(v, str) and 1 <= len(v) <= 128 and v == v.strip() and v != INVALID_ID and v.isprintable() and not ID_SECRET_RE.search(v)
+
+def _safe_id(v: object, pool: object = None) -> str:
+    return v if (_valid_id(v) and (pool is None or v in pool)) else INVALID_ID
+
+def _parse_json(raw: str) -> object:
+    def no_dup(pairs: list[tuple[str, object]]) -> dict[str, object]:
+        d: dict[str, object] = {}
+        for k, v in pairs:
+            if k in d:
+                raise ValueError("duplicate_json_key")
+            d[k] = v
+        return d
+    def strict_float(s: str) -> float:
+        v = float(s)
+        if not math.isfinite(v):
+            raise ValueError("nonfinite_json_number")
+        return v
+    def no_const(_s: str) -> object:
+        raise ValueError("nonstandard_json_constant")
+    return json.loads(raw, object_pairs_hook=no_dup, parse_float=strict_float, parse_constant=no_const)
 
 def _rows(obj: object, tag: str, errs: list[str]) -> list[dict]:
     ok = isinstance(obj, list) and all(isinstance(x, dict) for x in obj)
@@ -13,37 +52,41 @@ def _rows(obj: object, tag: str, errs: list[str]) -> list[dict]:
 def inspect_bundle(b: object) -> dict:
     if not isinstance(b, dict):
         return {"ok": False, "certification": "UNVERIFIED_AUXILIARY", "errors": ["invalid_root"]}
-    errs, h64, s_ne = [], lambda v: isinstance(v, str) and len(v) == 64 and bool(HEX64.fullmatch(v)), lambda v: isinstance(v, str) and bool(v.strip())
+    errs = []
+    h64 = lambda v: isinstance(v, str) and len(v) == 64 and bool(HEX64.fullmatch(v))
+    s_ne = lambda v: isinstance(v, str) and bool(v.strip()) and not any(0xD800 <= ord(c) <= 0xDFFF for c in v)
     def req(cond: bool, code: str) -> bool:
         errs.extend(() if cond else (code,))
         return cond
     run_id, goal = b.get("run_id"), b.get("goal_sha256")
-    req(s_ne(run_id), "missing_run_id")
+    ok_run = req(_valid_id(run_id), "missing_run_id")
     req(h64(goal), "invalid_goal_sha256")
     req(b.get("certified") is not True, "auxiliary_cannot_claim_certified")
     tasks, cps, offers, facts, seen, adopted, evidence = {}, {}, {}, {}, set(), [], set()
     for t in _rows(b.get("tasks"), "tasks", errs):
         tid = t.get("task_id")
-        if req(s_ne(tid) and tid not in tasks and s_ne(t.get("hypothesis")), f"invalid_task:{tid}"):
-            req(s_ne(run_id) and t.get("run_id") == run_id and h64(t.get("goal_sha256")) and t.get("goal_sha256") == goal, f"goal_mismatch:{tid}")
+        if req(_valid_id(tid) and tid not in tasks and s_ne(t.get("hypothesis")), f"invalid_task:{_safe_id(tid)}"):
+            req(ok_run and t.get("run_id") == run_id and h64(t.get("goal_sha256")) and t.get("goal_sha256") == goal, f"goal_mismatch:{tid}")
             tasks[tid] = t
     req(bool(tasks), "missing_tasks")
     for cp in _rows(b.get("checkpoints"), "checkpoints", errs):
         cid, tid, sha, par, ver = cp.get("id"), cp.get("task_id"), cp.get("artifact_sha256"), cp.get("parent_id"), cp.get("verifier")
-        if req(s_ne(cid) and cid not in cps and isinstance(tid, str) and tid in tasks and h64(sha) and (par is None or (isinstance(par, str) and par in cps)), f"invalid_checkpoint:{cid}"):
-            req("run_id" not in cp or (s_ne(run_id) and cp.get("run_id") == run_id), f"checkpoint_run_mismatch:{cid}")
+        if req(_valid_id(cid) and cid not in cps and isinstance(tid, str) and tid in tasks and h64(sha) and (par is None or (isinstance(par, str) and par in cps)), f"invalid_checkpoint:{_safe_id(cid)}"):
+            req("run_id" not in cp or (ok_run and cp.get("run_id") == run_id), f"checkpoint_run_mismatch:{cid}")
             req(h64(cp.get("goal_sha256")) and cp.get("goal_sha256") == goal, f"checkpoint_goal_mismatch:{cid}")
-            ok_v = cp.get("verified") is True and req(s_ne(ver) and ver != tid, f"unindependent_verifier:{cid}")
+            if cp.get("verified") is not True and ver is not None:
+                req(_valid_id(ver), f"unindependent_verifier:{cid}")
+            ok_v = cp.get("verified") is True and req(_valid_id(ver) and ver != tid, f"unindependent_verifier:{cid}")
             evidence.update((sha,) if ok_v else ())
             cps[cid] = {**cp, "verified": ok_v}
     for of in _rows(b.get("offers"), "offers", errs):
         oid, src, dst, esha = of.get("id"), of.get("from_task"), of.get("to_tasks"), of.get("evidence_sha256")
-        if req(s_ne(oid) and oid not in offers and isinstance(src, str) and src in tasks and h64(esha) and s_ne(of.get("repro")) and isinstance(dst, list) and bool(dst) and all(isinstance(r, str) and r in tasks and r != src for r in dst), f"invalid_offer:{oid}"):
+        if req(_valid_id(oid) and oid not in offers and isinstance(src, str) and src in tasks and h64(esha) and s_ne(of.get("repro")) and isinstance(dst, list) and bool(dst) and all(isinstance(r, str) and r in tasks and r != src for r in dst), f"invalid_offer:{_safe_id(oid)}"):
             offers[oid] = of
             evidence.add(esha)
     for rc in _rows(b.get("receipts"), "receipts", errs):
         oid, by, disp, cid = rc.get("offer_id"), rc.get("by_task"), rc.get("disposition"), rc.get("checkpoint_id")
-        if req(isinstance(oid, str) and oid in offers and isinstance(by, str) and by in offers[oid]["to_tasks"] and isinstance(disp, str) and disp in {"adopted", "rejected", "duplicate"} and (oid, by) not in seen, f"invalid_receipt:{oid}:{by}"):
+        if req(isinstance(oid, str) and oid in offers and isinstance(by, str) and by in offers[oid]["to_tasks"] and isinstance(disp, str) and disp in {"adopted", "rejected", "duplicate"} and (cid is None or _valid_id(cid)) and (oid, by) not in seen, f"invalid_receipt:{_safe_id(oid, offers)}:{_safe_id(by, tasks)}"):
             seen.add((oid, by))
             cp = cps.get(cid) if isinstance(cid, str) else None
             if disp == "adopted" and req(bool(cp and cp["task_id"] == by and cp["verified"]), f"unverified_adoption:{oid}:{by}"):
@@ -51,14 +94,14 @@ def inspect_bundle(b: object) -> dict:
     errs.extend(f"unhandled_offer:{oid}:{r}" for oid, of in offers.items() for r in of["to_tasks"] if (oid, r) not in seen)
     for it in _rows(b.get("intelligence"), "intelligence", errs):
         fid, txt, src, sup = it.get("fact_id"), it.get("summary"), it.get("source_sha256"), it.get("supersedes")
-        if req(s_ne(fid) and fid not in facts and h64(src) and src in evidence and (sup is None or (isinstance(sup, str) and sup in facts)), f"invalid_intelligence_lineage:{fid}") and req(isinstance(txt, str) and 1 <= len(txt.strip()) <= 240 and "\n" not in txt and not LEAK_RE.search(txt), f"unrefined_or_sensitive_intelligence:{fid}"):
+        if req(_valid_id(fid) and fid not in facts and h64(src) and src in evidence and (sup is None or (isinstance(sup, str) and sup in facts)), f"invalid_intelligence_lineage:{_safe_id(fid)}") and req(isinstance(txt, str) and 1 <= len(txt.strip()) <= 240 and all(c.isprintable() or c == "\u3000" for c in txt) and not LEAK_RE.search(txt), f"unrefined_or_sensitive_intelligence:{fid}"):
             facts[fid] = it
     rid, rtask = b.get("resume_from"), b.get("resume_task")
     cp = cps.get(rid) if isinstance(rid, str) else None
-    rsha = cp["artifact_sha256"] if (rid is not None or rtask is not None) and req(bool(cp and cp["verified"] and isinstance(rtask, str) and rtask in tasks and rtask != cp["task_id"]), f"invalid_resume:{rid}:{rtask}") else None
+    rsha = cp["artifact_sha256"] if (rid is not None or rtask is not None) and req(bool(cp and cp["verified"] and isinstance(rtask, str) and rtask in tasks and rtask != cp["task_id"]), f"invalid_resume:{_safe_id(rid, cps)}:{_safe_id(rtask, tasks)}") else None
     superseded = {i["supersedes"] for i in facts.values() if i.get("supersedes")}
     return {"ok": not errs, "certification": "UNVERIFIED_AUXILIARY", "mode": "resume" if (rid is not None or rtask is not None) else "handoff",
-            "resume_artifact_sha256": rsha, "adopted_offers": sorted(adopted), "active_facts": sorted(set(facts) - superseded), "errors": errs}
+            "resume_artifact_sha256": None if errs else rsha, "adopted_offers": [] if errs else sorted(adopted), "active_facts": [] if errs else sorted(set(facts) - superseded), "errors": errs}
 
 def selftest() -> int:
     g, e1, e2, a1, a2 = (hashlib.sha256(s.encode()).hexdigest() for s in ("goal-1", "ev-1", "ev-2", "art-1", "art-2"))
@@ -84,14 +127,12 @@ def main(argv: list[str]) -> int:
         return 2
     try:
         raw = (sys.stdin.buffer.read() if argv[0] == "-" else pathlib.Path(argv[0]).read_bytes()).decode("utf-8")
-        data = json.loads(raw)
+        data = _parse_json(raw)
     except (OSError, UnicodeDecodeError, json.JSONDecodeError, RecursionError, ValueError) as exc:
         out = {"ok": False, "certification": "UNVERIFIED_AUXILIARY", "errors": [f"input_error:{type(exc).__name__}"]}
     else:
         out = inspect_bundle(data)
-        if not out["ok"] and "mode" in out:
-            out.update(resume_artifact_sha256=None, adopted_offers=[], active_facts=[])
-    print(json.dumps(out, sort_keys=True))
+    print(json.dumps(out, sort_keys=True, allow_nan=False))
     return 0 if out["ok"] else 1
 
 if __name__ == "__main__":

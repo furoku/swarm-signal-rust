@@ -1675,8 +1675,8 @@
     },
     {
       "path": "tools/gemini-web/task_handoff_guard.py",
-      "sha256": "46b50b41f389b77cac6fe1cd6d3d65684c1ac29533b9fb38f6791c9d1ccc4905",
-      "size": 8436,
+      "sha256": "a8bf04178279e6436ec4a6dd1f75bfa1a456d707bf2d4fbf99b5aa7a937c3d15",
+      "size": 11015,
       "mode": "0644"
     },
     {
